@@ -1,0 +1,52 @@
+{
+  "schema": "cain43.ksr106.preregistration.v1",
+  "campaign_id": "KSR-106",
+  "project": "CAIN-43 VISION",
+  "title": "PARTITION-META: independent reimplementation of the bucket-prior effect and a test of whether a meta-level can select a better bucket partition",
+  "created_utc": "2026-12-08T03:05:00Z",
+  "status": "FROZEN BEFORE EXECUTION",
+  "status_line": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED",
+  "numbering_rationale": {
+    "observed": "KSR-100..KSR-105 exist and are executed/preregistered; KSR-106+ is free.",
+    "decision": "KSR-106 is the next canonically free campaign position."
+  },
+  "diagnosis": "KSR-105 showed that a bucket-conditioned prior ties a human given the same bucket split; the remaining question is whether the bucket partition itself can be selected by a meta-level. KSR-105 also has no independent reimplementation.",
+  "parts": {
+    "A": "Independent clean-room reimplementation of the KSR-105 bucket-prior effect, written without importing the KSR-105 engine.",
+    "B": "Partition-headroom measurement: oracle partition vs fixed partition on held-out families whose true partition differs.",
+    "C": "Second-order test: can a meta-selector or mixture of partition priors beat the fixed partition under equal information?"
+  },
+  "substrate": {
+    "domain": "piecewise maps on Z/251; train+validation below the breakpoint, query above it",
+    "dev_tasks": 20,
+    "heldout_tasks": 12,
+    "seeds": 24,
+    "seed_list": [10601, 10602, 10603, 10604, 10605, 10606, 10607, 10608, 10609, 10610, 10611, 10612, 10613, 10614, 10615, 10616, 10617, 10618, 10619, 10620, 10621, 10622, 10623, 10624],
+    "partitions": ["mod4", "mod5", "mod3", "highbit", "popcount4"],
+    "fixed_partition": "mod4",
+    "deltas": [[1,1],[2,3],[3,1],[0,2],[4,5]]
+  },
+  "hypotheses": {
+    "A1_replication": {"null": "the independent bucket-prior arm equals the global-prior arm on the mod4 held-out family.", "alternative": "bucket prior > global prior.", "sesoi": 0.05},
+    "A2_replication_vs_cold": {"null": "bucket prior equals cold start.", "alternative": "bucket prior > cold start.", "sesoi": 0.05},
+    "B1_oracle_vs_fixed_mod5": {"null": "oracle mod5 equals fixed mod4 on the mod5 family.", "alternative": "oracle mod5 > fixed mod4.", "sesoi": 0.05},
+    "B2_oracle_vs_fixed_mod3": {"null": "oracle mod3 equals fixed mod4 on the mod3 family.", "alternative": "oracle mod3 > fixed mod4.", "sesoi": 0.05},
+    "B3_oracle_vs_fixed_highbit": {"null": "oracle highbit equals fixed mod4 on the highbit family.", "alternative": "oracle highbit > fixed mod4.", "sesoi": 0.05},
+    "B4_oracle_vs_fixed_popcount": {"null": "oracle popcount4 equals fixed mod4 on the popcount family.", "alternative": "oracle popcount4 > fixed mod4.", "sesoi": 0.05},
+    "C1_meta_select_vs_fixed": {"null": "the dev-selected partition equals fixed mod4 on the pooled non-mod4 held-out families.", "alternative": "dev-selected partition > fixed mod4.", "sesoi": 0.05},
+    "C2_mixture_vs_fixed": {"null": "the prior mixture equals fixed mod4 on the pooled non-mod4 families.", "alternative": "mixture > fixed mod4.", "sesoi": 0.05}
+  },
+  "analysis": {
+    "primary": "paired two-sided test across 24 seeds; exact/Monte-Carlo sign-flip for zero-variance diffs; Holm over A/B/C",
+    "sesoi": 0.05,
+    "negative_controls": ["GLOBAL", "COLD", "RANDOM_PARTITION"],
+    "stopping_rule": "one frozen execution; no arm added or removed after execution",
+    "reporting_rule": "report every arm and every hypothesis, including nulls"
+  },
+  "limitations": [
+    "Constructed microcosm; only five candidate partitions.",
+    "The dev-selected partition is chosen by dev accuracy, not by a learned family-feature model.",
+    "No external reviewer and no external live engine reproduction; count 0.",
+    "The same team writes the generator, the baselines and the engine."
+  ]
+}

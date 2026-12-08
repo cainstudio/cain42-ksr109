@@ -1,0 +1,2418 @@
+{
+ "schema": "cain43.ksr109.results.v1",
+ "campaign_id": "KSR-109",
+ "project": "CAIN-43 VISION",
+ "generated_at": "2026-12-08T03:18:05Z",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "external_reproduction": 0,
+ "external_review": "1 VERIFIED SCOPED ATTESTATION (does not cover this campaign)",
+ "preregistration_sha256": "eccbe62b8d2068041348b5a1d3dcbc8dcaab3acb719d9dfcd6bbc85d7191cd38",
+ "seeds": [
+  10601,
+  10602,
+  10603,
+  10604,
+  10605,
+  10606,
+  10607,
+  10608,
+  10609,
+  10610,
+  10611,
+  10612,
+  10613,
+  10614,
+  10615,
+  10616,
+  10617,
+  10618,
+  10619,
+  10620,
+  10621,
+  10622,
+  10623,
+  10624
+ ],
+ "tests": {
+  "H1_active_vs_fixed": {
+   "mean_diff": 0.4622395833333333,
+   "sd_diff": 0.17986709282808663,
+   "ci95_t": [
+    0.386288371139238,
+    0.5381907955274287
+   ],
+   "p_two_sided": 8.432413957358005e-12,
+   "p_holm": 5.902689770150604e-11,
+   "decision": "CONFIRMED"
+  },
+  "H2_active_vs_random_probe": {
+   "mean_diff": 0.044270833333333336,
+   "sd_diff": 0.19954871526645504,
+   "ci95_t": [
+    -0.03999119913720541,
+    0.12853286580387208
+   ],
+   "p_two_sided": 0.28835739812866623,
+   "p_holm": 0.5767147962573325,
+   "decision": "NOT_SUPPORTED"
+  },
+  "H3_active_vs_oracle": {
+   "mean_diff": -0.2786458333333333,
+   "sd_diff": 0.150270551597897,
+   "ci95_t": [
+    -0.34209952222930146,
+    -0.21519214443736517
+   ],
+   "p_two_sided": 4.5337279267155105e-09,
+   "p_holm": 2.7202367560293063e-08,
+   "decision": "INFERIOR"
+  },
+  "H4_two_vs_one": {
+   "mean_diff": 0.21744791666666666,
+   "sd_diff": 0.17398755232784968,
+   "ci95_t": [
+    0.14397941668588365,
+    0.29091641664744966
+   ],
+   "p_two_sided": 3.025893256443714e-06,
+   "p_holm": 1.2103573025774857e-05,
+   "decision": "CONFIRMED"
+  },
+  "H5_two_vs_oracle": {
+   "mean_diff": -0.061197916666666664,
+   "sd_diff": 0.13558422256484892,
+   "ci95_t": [
+    -0.11845011269808142,
+    -0.0039457206352518995
+   ],
+   "p_two_sided": 0.03723474095231582,
+   "p_holm": 0.11170422285694745,
+   "decision": "INFERIOR"
+  },
+  "H6_no_harm_mod4": {
+   "mean_diff": 0.0,
+   "sd_diff": 0.0,
+   "ci95_t": [
+    0.0,
+    0.0
+   ],
+   "p_two_sided": 1.0,
+   "p_holm": 1.0,
+   "decision": "NON_INFERIOR_NS"
+  },
+  "H7_two_vs_random": {
+   "mean_diff": 0.26171875,
+   "sd_diff": 0.1978168250265557,
+   "ci95_t": [
+    0.17818803063982103,
+    0.345249469360179
+   ],
+   "p_two_sided": 1.2962247089318904e-06,
+   "p_holm": 6.481123544659452e-06,
+   "decision": "CONFIRMED"
+  }
+ },
+ "summary": {
+  "mod4:FIXED_MOD4": 0.9948,
+  "mod4:DEV_SELECT": 0.9583,
+  "mod4:RANDOM_PROBE": 0.9948,
+  "mod4:ACTIVE_PROBE": 0.9948,
+  "mod4:TWO_ACTIVE": 0.9948,
+  "mod4:ORACLE_P": 0.9948,
+  "mod4:COLD": 0.0,
+  "mod5:FIXED_MOD4": 0.2344,
+  "mod5:DEV_SELECT": 0.2396,
+  "mod5:RANDOM_PROBE": 0.6979,
+  "mod5:ACTIVE_PROBE": 0.8958,
+  "mod5:TWO_ACTIVE": 0.9531,
+  "mod5:ORACLE_P": 0.9531,
+  "mod5:COLD": 0.0,
+  "mod3:FIXED_MOD4": 0.2969,
+  "mod3:DEV_SELECT": 0.3385,
+  "mod3:RANDOM_PROBE": 0.7969,
+  "mod3:ACTIVE_PROBE": 0.8281,
+  "mod3:TWO_ACTIVE": 0.9948,
+  "mod3:ORACLE_P": 0.9948,
+  "mod3:COLD": 0.0,
+  "highbit:FIXED_MOD4": 0.2552,
+  "highbit:DEV_SELECT": 0.2552,
+  "highbit:RANDOM_PROBE": 0.724,
+  "highbit:ACTIVE_PROBE": 0.6406,
+  "highbit:TWO_ACTIVE": 0.8958,
+  "highbit:ORACLE_P": 1.0,
+  "highbit:COLD": 0.0,
+  "popcount4:FIXED_MOD4": 0.1875,
+  "popcount4:DEV_SELECT": 0.1927,
+  "popcount4:RANDOM_PROBE": 0.4271,
+  "popcount4:ACTIVE_PROBE": 0.4583,
+  "popcount4:TWO_ACTIVE": 0.849,
+  "popcount4:ORACLE_P": 0.9896,
+  "popcount4:COLD": 0.0
+ },
+ "raw_runs": [
+  {
+   "seed": 10601,
+   "dev_selected": "mod4",
+   "mod4": {
+    "FIXED_MOD4": 1.0,
+    "DEV_SELECT": 1.0,
+    "RANDOM_PROBE": 1.0,
+    "ACTIVE_PROBE": 1.0,
+    "TWO_ACTIVE": 1.0,
+    "ORACLE_P": 1.0,
+    "COLD": 0.0,
+    "disagreement": [
+     5,
+     5,
+     5,
+     5
+    ],
+    "active_selected": "mod4",
+    "two_selected": "mod4",
+    "random_selected": "mod4"
+   },
+   "mod5": {
+    "FIXED_MOD4": 0.125,
+    "DEV_SELECT": 0.125,
+    "RANDOM_PROBE": 1.0,
+    "ACTIVE_PROBE": 1.0,
+    "TWO_ACTIVE": 1.0,
+    "ORACLE_P": 1.0,
+    "COLD": 0.0,
+    "disagreement": [
+     5,
+     5,
+     5,
+     5
+    ],
+    "active_selected": "mod5",
+    "two_selected": "mod5",
+    "random_selected": "mod5"
+   },
+   "mod3": {
+    "FIXED_MOD4": 0.0,
+    "DEV_SELECT": 0.0,
+    "RANDOM_PROBE": 0.0,
+    "ACTIVE_PROBE": 0.0,
+    "TWO_ACTIVE": 1.0,
+    "ORACLE_P": 1.0,
+    "COLD": 0.0,
+    "disagreement": [
+     0,
+     5,
+     5,
+     5
+    ],
+    "active_selected": "mod4",
+    "two_selected": "mod3",
+    "random_selected": "mod4"
+   },
+   "highbit": {
+    "FIXED_MOD4": 0.625,
+    "DEV_SELECT": 0.625,
+    "RANDOM_PROBE": 1.0,
+    "ACTIVE_PROBE": 1.0,
+    "TWO_ACTIVE": 1.0,
+    "ORACLE_P": 1.0,
+    "COLD": 0.0,
+    "disagreement": [
+     5,
+     5,
+     5,
+     0
+    ],
+    "active_selected": "highbit",
+    "two_selected": "highbit",
+    "random_selected": "highbit"
+   },
+   "popcount4": {
+    "FIXED_MOD4": 0.25,
+    "DEV_SELECT": 0.25,
+    "RANDOM_PROBE": 0.25,
+    "ACTIVE_PROBE": 0.25,
+    "TWO_ACTIVE": 1.0,
+    "ORACLE_P": 1.0,
+    "COLD": 0.0,
+    "disagreement": [
+     5,
+     5,
+     5,
+     5
+    ],
+    "active_selected": "mod3",
+    "two_selected": "popcount4",
+    "random_selected": "mod3"
+   }
+  },
+  {
+   "seed": 10602,
+   "dev_selected": "mod4",
+   "mod4": {
+    "FIXED_MOD4": 1.0,
+    "DEV_SELECT": 1.0,
+    "RANDOM_PROBE": 1.0,
+    "ACTIVE_PROBE": 1.0,
+    "TWO_ACTIVE": 1.0,
+    "ORACLE_P": 1.0,
+    "COLD": 0.0,
+    "disagreement": [
+     5,
+     5,
+     5,
+     5
+    ],
+    "active_selected": "mod4",
+    "two_selected": "mod4",
+    "random_selected": "mod4"
+   },
+   "mod5": {
+    "FIXED_MOD4": 0.375,
+    "DEV_SELECT": 0.375,
+    "RANDOM_PROBE": 1.0,
+    "ACTIVE_PROBE": 1.0,
+    "TWO_ACTIVE": 1.0,
+    "ORACLE_P": 1.0,
+    "COLD": 0.0,
+    "disagreement": [
+     5,
+     5,
+     5,
+     5
+    ],
+    "active_selected": "mod5",
+    "two_selected": "mod5",
+    "random_selected": "mod5"
+   },
+   "mod3": {
+    "FIXED_MOD4": 0.375,
+    "DEV_SELECT": 0.375,
+    "RANDOM_PROBE": 1.0,
+    "ACTIVE_PROBE": 1.0,
+    "TWO_ACTIVE": 1.0,
+    "ORACLE_P": 1.0,
+    "COLD": 0.0,
+    "disagreement": [
+     5,
+     5,
+     5,
+     5
+    ],
+    "active_selected": "mod3",
+    "two_selected": "mod3",
+    "random_selected": "mod3"
+   },
+   "highbit": {
+    "FIXED_MOD4": 0.125,
+    "DEV_SELECT": 0.125,
+    "RANDOM_PROBE": 0.125,
+    "ACTIVE_PROBE": 0.125,
+    "TWO_ACTIVE": 1.0,
+    "ORACLE_P": 1.0,
+    "COLD": 0.0,
+    "disagreement": [
+     5,
+     5,
+     5,
+     5
+    ],
+    "active_selected": "mod4",
+    "two_selected": "highbit",
+    "random_selected": "mod4"
+   },
+   "popcount4": {
+    "FIXED_MOD4": 0.125,
+    "DEV_SELECT": 0.125,
+    "RANDOM_PROBE": 0.25,
+    "ACTIVE_PROBE": 0.25,
+    "TWO_ACTIVE": 1.0,
+    "ORACLE_P": 1.0,
+    "COLD": 0.0,
+    "disagreement": [
+     5,
+     5,
+     5,
+     5
+    ],
+    "active_selected": "mod5",
+    "two_selected": "popcount4",
+    "random_selected": "mod5"
+   }
+  },
+  {
+   "seed": 10603,
+   "dev_selected": "mod4",
+   "mod4": {
+    "FIXED_MOD4": 1.0,
+    "DEV_SELECT": 1.0,
+    "RANDOM_PROBE": 1.0,
+    "ACTIVE_PROBE": 1.0,
+    "TWO_ACTIVE": 1.0,
+    "ORACLE_P": 1.0,
+    "COLD": 0.0,
+    "disagreement": [
+     5,
+     5,
+     5,
+     5
+    ],
+    "active_selected": "mod4",
+    "two_selected": "mod4",
+    "random_selected": "mod4"
+   },
+   "mod5": {
+    "FIXED_MOD4": 0.375,
+    "DEV_SELECT": 0.375,
+    "RANDOM_PROBE": 1.0,
+    "ACTIVE_PROBE": 1.0,
+    "TWO_ACTIVE": 1.0,
+    "ORACLE_P": 1.0,
+    "COLD": 0.0,
+    "disagreement": [
+     5,
+     5,
+     5,
+     5
+    ],
+    "active_selected": "mod5",
+    "two_selected": "mod5",
+    "random_selected": "mod5"
+   },
+   "mod3": {
+    "FIXED_MOD4": 0.25,
+    "DEV_SELECT": 0.25,
+    "RANDOM_PROBE": 1.0,
+    "ACTIVE_PROBE": 0.25,
+    "TWO_ACTIVE": 1.0,
+    "ORACLE_P": 1.0,
+    "COLD": 0.0,
+    "disagreement": [
+     5,
+     5,
+     5,
+     5
+    ],
+    "active_selected": "mod4",
+    "two_selected": "mod3",
+    "random_selected": "mod3"
+   },
+   "highbit": {
+    "FIXED_MOD4": 0.375,
+    "DEV_SELECT": 0.375,
+    "RANDOM_PROBE": 1.0,
+    "ACTIVE_PROBE": 1.0,
+    "TWO_ACTIVE": 1.0,
+    "ORACLE_P": 1.0,
+    "COLD": 0.0,
+    "disagreement": [
+     5,
+     5,
+     5,
+     5
+    ],
+    "active_selected": "highbit",
+    "two_selected": "highbit",
+    "random_selected": "highbit"
+   },
+   "popcount4": {
+    "FIXED_MOD4": 0.125,
+    "DEV_SELECT": 0.125,
+    "RANDOM_PROBE": 0.125,
+    "ACTIVE_PROBE": 0.25,
+    "TWO_ACTIVE": 0.75,
+    "ORACLE_P": 0.75,
+    "COLD": 0.0,
+    "disagreement": [
+     5,
+     5,
+     5,
+     5
+    ],
+    "active_selected": "mod5",
+    "two_selected": "popcount4",
+    "random_selected": "mod4"
+   }
+  },
+  {
+   "seed": 10604,
+   "dev_selected": "mod4",
+   "mod4": {
+    "FIXED_MOD4": 1.0,
+    "DEV_SELECT": 1.0,
+    "RANDOM_PROBE": 1.0,
+    "ACTIVE_PROBE": 1.0,
+    "TWO_ACTIVE": 1.0,
+    "ORACLE_P": 1.0,
+    "COLD": 0.0,
+    "disagreement": [
+     5,
+     5,
+     5,
+     5
+    ],
+    "active_selected": "mod4",
+    "two_selected": "mod4",
+    "random_selected": "mod4"
+   },
+   "mod5": {
+    "FIXED_MOD4": 0.25,
+    "DEV_SELECT": 0.25,
+    "RANDOM_PROBE": 1.0,
+    "ACTIVE_PROBE": 1.0,
+    "TWO_ACTIVE": 1.0,
+    "ORACLE_P": 1.0,
+    "COLD": 0.0,
+    "disagreement": [
+     5,
+     5,
+     5,
+     5
+    ],
+    "active_selected": "mod5",
+    "two_selected": "mod5",
+    "random_selected": "mod5"
+   },
+   "mod3": {
+    "FIXED_MOD4": 0.375,
+    "DEV_SELECT": 0.375,
+    "RANDOM_PROBE": 0.375,
+    "ACTIVE_PROBE": 1.0,
+    "TWO_ACTIVE": 1.0,
+    "ORACLE_P": 1.0,
+    "COLD": 0.0,
+    "disagreement": [
+     5,
+     5,
+     5,
+     5
+    ],
+    "active_selected": "mod3",
+    "two_selected": "mod3",
+    "random_selected": "mod4"
+   },
+   "highbit": {
+    "FIXED_MOD4": 0.25,
+    "DEV_SELECT": 0.25,
+    "RANDOM_PROBE": 1.0,
+    "ACTIVE_PROBE": 1.0,
+    "TWO_ACTIVE": 1.0,
+    "ORACLE_P": 1.0,
+    "COLD": 0.0,
+    "disagreement": [
+     5,
+     5,
+     5,
+     5
+    ],
+    "active_selected": "highbit",
+    "two_selected": "highbit",
+    "random_selected": "highbit"
+   },
+   "popcount4": {
+    "FIXED_MOD4": 0.375,
+    "DEV_SELECT": 0.375,
+    "RANDOM_PROBE": 1.0,
+    "ACTIVE_PROBE": 0.5,
+    "TWO_ACTIVE": 0.5,
+    "ORACLE_P": 1.0,
+    "COLD": 0.0,
+    "disagreement": [
+     5,
+     5,
+     5,
+     5
+    ],
+    "active_selected": "mod3",
+    "two_selected": "mod3",
+    "random_selected": "popcount4"
+   }
+  },
+  {
+   "seed": 10605,
+   "dev_selected": "mod4",
+   "mod4": {
+    "FIXED_MOD4": 1.0,
+    "DEV_SELECT": 1.0,
+    "RANDOM_PROBE": 1.0,
+    "ACTIVE_PROBE": 1.0,
+    "TWO_ACTIVE": 1.0,
+    "ORACLE_P": 1.0,
+    "COLD": 0.0,
+    "disagreement": [
+     5,
+     5,
+     5,
+     5
+    ],
+    "active_selected": "mod4",
+    "two_selected": "mod4",
+    "random_selected": "mod4"
+   },
+   "mod5": {
+    "FIXED_MOD4": 0.75,
+    "DEV_SELECT": 0.75,
+    "RANDOM_PROBE": 0.75,
+    "ACTIVE_PROBE": 0.75,
+    "TWO_ACTIVE": 1.0,
+    "ORACLE_P": 1.0,
+    "COLD": 0.0,
+    "disagreement": [
+     5,
+     5,
+     5,
+     5
+    ],
+    "active_selected": "mod4",
+    "two_selected": "mod5",
+    "random_selected": "mod4"
+   },
+   "mod3": {
+    "FIXED_MOD4": 0.5,
+    "DEV_SELECT": 0.5,
+    "RANDOM_PROBE": 1.0,
+    "ACTIVE_PROBE": 1.0,
+    "TWO_ACTIVE": 1.0,
+    "ORACLE_P": 1.0,
+    "COLD": 0.0,
+    "disagreement": [
+     5,
+     5,
+     5,
+     5
+    ],
+    "active_selected": "mod3",
+    "two_selected": "mod3",
+    "random_selected": "mod3"
+   },
+   "highbit": {
+    "FIXED_MOD4": 0.125,
+    "DEV_SELECT": 0.125,
+    "RANDOM_PROBE": 1.0,
+    "ACTIVE_PROBE": 1.0,
+    "TWO_ACTIVE": 1.0,
+    "ORACLE_P": 1.0,
+    "COLD": 0.0,
+    "disagreement": [
+     5,
+     5,
+     5,
+     5
+    ],
+    "active_selected": "highbit",
+    "two_selected": "highbit",
+    "random_selected": "highbit"
+   },
+   "popcount4": {
+    "FIXED_MOD4": 0.375,
+    "DEV_SELECT": 0.375,
+    "RANDOM_PROBE": 0.25,
+    "ACTIVE_PROBE": 0.25,
+    "TWO_ACTIVE": 1.0,
+    "ORACLE_P": 1.0,
+    "COLD": 0.0,
+    "disagreement": [
+     5,
+     5,
+     5,
+     5
+    ],
+    "active_selected": "mod3",
+    "two_selected": "popcount4",
+    "random_selected": "mod3"
+   }
+  },
+  {
+   "seed": 10606,
+   "dev_selected": "mod4",
+   "mod4": {
+    "FIXED_MOD4": 1.0,
+    "DEV_SELECT": 1.0,
+    "RANDOM_PROBE": 1.0,
+    "ACTIVE_PROBE": 1.0,
+    "TWO_ACTIVE": 1.0,
+    "ORACLE_P": 1.0,
+    "COLD": 0.0,
+    "disagreement": [
+     5,
+     5,
+     5,
+     5
+    ],
+    "active_selected": "mod4",
+    "two_selected": "mod4",
+    "random_selected": "mod4"
+   },
+   "mod5": {
+    "FIXED_MOD4": 0.25,
+    "DEV_SELECT": 0.25,
+    "RANDOM_PROBE": 1.0,
+    "ACTIVE_PROBE": 1.0,
+    "TWO_ACTIVE": 1.0,
+    "ORACLE_P": 1.0,
+    "COLD": 0.0,
+    "disagreement": [
+     5,
+     5,
+     5,
+     5
+    ],
+    "active_selected": "mod5",
+    "two_selected": "mod5",
+    "random_selected": "mod5"
+   },
+   "mod3": {
+    "FIXED_MOD4": 0.25,
+    "DEV_SELECT": 0.25,
+    "RANDOM_PROBE": 1.0,
+    "ACTIVE_PROBE": 1.0,
+    "TWO_ACTIVE": 1.0,
+    "ORACLE_P": 1.0,
+    "COLD": 0.0,
+    "disagreement": [
+     5,
+     5,
+     5,
+     5
+    ],
+    "active_selected": "mod3",
+    "two_selected": "mod3",
+    "random_selected": "mod3"
+   },
+   "highbit": {
+    "FIXED_MOD4": 0.125,
+    "DEV_SELECT": 0.125,
+    "RANDOM_PROBE": 0.25,
+    "ACTIVE_PROBE": 0.125,
+    "TWO_ACTIVE": 1.0,
+    "ORACLE_P": 1.0,
+    "COLD": 0.0,
+    "disagreement": [
+     5,
+     5,
+     5,
+     5
+    ],
+    "active_selected": "mod4",
+    "two_selected": "highbit",
+    "random_selected": "mod3"
+   },
+   "popcount4": {
+    "FIXED_MOD4": 0.125,
+    "DEV_SELECT": 0.125,
+    "RANDOM_PROBE": 0.25,
+    "ACTIVE_PROBE": 0.25,
+    "TWO_ACTIVE": 1.0,
+    "ORACLE_P": 1.0,
+    "COLD": 0.0,
+    "disagreement": [
+     5,
+     5,
+     5,
+     5
+    ],
+    "active_selected": "mod5",
+    "two_selected": "popcount4",
+    "random_selected": "highbit"
+   }
+  },
+  {
+   "seed": 10607,
+   "dev_selected": "mod4",
+   "mod4": {
+    "FIXED_MOD4": 1.0,
+    "DEV_SELECT": 1.0,
+    "RANDOM_PROBE": 1.0,
+    "ACTIVE_PROBE": 1.0,
+    "TWO_ACTIVE": 1.0,
+    "ORACLE_P": 1.0,
+    "COLD": 0.0,
+    "disagreement": [
+     5,
+     5,
+     5,
+     5
+    ],
+    "active_selected": "mod4",
+    "two_selected": "mod4",
+    "random_selected": "mod4"
+   },
+   "mod5": {
+    "FIXED_MOD4": 0.125,
+    "DEV_SELECT": 0.125,
+    "RANDOM_PROBE": 0.125,
+    "ACTIVE_PROBE": 1.0,
+    "TWO_ACTIVE": 1.0,
+    "ORACLE_P": 1.0,
+    "COLD": 0.0,
+    "disagreement": [
+     5,
+     5,
+     5,
+     5
+    ],
+    "active_selected": "mod5",
+    "two_selected": "mod5",
+    "random_selected": "mod4"
+   },
+   "mod3": {
+    "FIXED_MOD4": 0.625,
+    "DEV_SELECT": 0.625,
+    "RANDOM_PROBE": 1.0,
+    "ACTIVE_PROBE": 1.0,
+    "TWO_ACTIVE": 1.0,
+    "ORACLE_P": 1.0,
+    "COLD": 0.0,
+    "disagreement": [
+     5,
+     5,
+     5,
+     5
+    ],
+    "active_selected": "mod3",
+    "two_selected": "mod3",
+    "random_selected": "mod3"
+   },
+   "highbit": {
+    "FIXED_MOD4": 0.5,
+    "DEV_SELECT": 0.5,
+    "RANDOM_PROBE": 0.5,
+    "ACTIVE_PROBE": 0.0,
+    "TWO_ACTIVE": 1.0,
+    "ORACLE_P": 1.0,
+    "COLD": 0.0,
+    "disagreement": [
+     5,
+     5,
+     5,
+     5
+    ],
+    "active_selected": "mod5",
+    "two_selected": "highbit",
+    "random_selected": "mod4"
+   },
+   "popcount4": {
+    "FIXED_MOD4": 0.125,
+    "DEV_SELECT": 0.125,
+    "RANDOM_PROBE": 0.25,
+    "ACTIVE_PROBE": 1.0,
+    "TWO_ACTIVE": 1.0,
+    "ORACLE_P": 1.0,
+    "COLD": 0.0,
+    "disagreement": [
+     5,
+     5,
+     5,
+     5
+    ],
+    "active_selected": "popcount4",
+    "two_selected": "popcount4",
+    "random_selected": "mod3"
+   }
+  },
+  {
+   "seed": 10608,
+   "dev_selected": "mod4",
+   "mod4": {
+    "FIXED_MOD4": 1.0,
+    "DEV_SELECT": 1.0,
+    "RANDOM_PROBE": 1.0,
+    "ACTIVE_PROBE": 1.0,
+    "TWO_ACTIVE": 1.0,
+    "ORACLE_P": 1.0,
+    "COLD": 0.0,
+    "disagreement": [
+     5,
+     5,
+     5,
+     5
+    ],
+    "active_selected": "mod4",
+    "two_selected": "mod4",
+    "random_selected": "mod4"
+   },
+   "mod5": {
+    "FIXED_MOD4": 0.375,
+    "DEV_SELECT": 0.375,
+    "RANDOM_PROBE": 0.375,
+    "ACTIVE_PROBE": 1.0,
+    "TWO_ACTIVE": 1.0,
+    "ORACLE_P": 1.0,
+    "COLD": 0.0,
+    "disagreement": [
+     5,
+     5,
+     5,
+     5
+    ],
+    "active_selected": "mod5",
+    "two_selected": "mod5",
+    "random_selected": "mod4"
+   },
+   "mod3": {
+    "FIXED_MOD4": 0.25,
+    "DEV_SELECT": 0.25,
+    "RANDOM_PROBE": 1.0,
+    "ACTIVE_PROBE": 0.25,
+    "TWO_ACTIVE": 1.0,
+    "ORACLE_P": 1.0,
+    "COLD": 0.0,
+    "disagreement": [
+     5,
+     5,
+     5,
+     5
+    ],
+    "active_selected": "mod4",
+    "two_selected": "mod3",
+    "random_selected": "mod3"
+   },
+   "highbit": {
+    "FIXED_MOD4": 0.0,
+    "DEV_SELECT": 0.0,
+    "RANDOM_PROBE": 0.375,
+    "ACTIVE_PROBE": 1.0,
+    "TWO_ACTIVE": 1.0,
+    "ORACLE_P": 1.0,
+    "COLD": 0.0,
+    "disagreement": [
+     5,
+     5,
+     5,
+     5
+    ],
+    "active_selected": "highbit",
+    "two_selected": "highbit",
+    "random_selected": "mod3"
+   },
+   "popcount4": {
+    "FIXED_MOD4": 0.125,
+    "DEV_SELECT": 0.125,
+    "RANDOM_PROBE": 0.25,
+    "ACTIVE_PROBE": 0.375,
+    "TWO_ACTIVE": 1.0,
+    "ORACLE_P": 1.0,
+    "COLD": 0.0,
+    "disagreement": [
+     5,
+     5,
+     5,
+     5
+    ],
+    "active_selected": "highbit",
+    "two_selected": "popcount4",
+    "random_selected": "mod5"
+   }
+  },
+  {
+   "seed": 10609,
+   "dev_selected": "mod4",
+   "mod4": {
+    "FIXED_MOD4": 1.0,
+    "DEV_SELECT": 1.0,
+    "RANDOM_PROBE": 1.0,
+    "ACTIVE_PROBE": 1.0,
+    "TWO_ACTIVE": 1.0,
+    "ORACLE_P": 1.0,
+    "COLD": 0.0,
+    "disagreement": [
+     5,
+     5,
+     5,
+     5
+    ],
+    "active_selected": "mod4",
+    "two_selected": "mod4",
+    "random_selected": "mod4"
+   },
+   "mod5": {
+    "FIXED_MOD4": 0.0,
+    "DEV_SELECT": 0.0,
+    "RANDOM_PROBE": 0.0,
+    "ACTIVE_PROBE": 0.875,
+    "TWO_ACTIVE": 0.875,
+    "ORACLE_P": 0.875,
+    "COLD": 0.0,
+    "disagreement": [
+     5,
+     5,
+     5,
+     5
+    ],
+    "active_selected": "mod5",
+    "two_selected": "mod5",
+    "random_selected": "mod4"
+   },
+   "mod3": {
+    "FIXED_MOD4": 0.5,
+    "DEV_SELECT": 0.5,
+    "RANDOM_PROBE": 1.0,
+    "ACTIVE_PROBE": 0.5,
+    "TWO_ACTIVE": 1.0,
+    "ORACLE_P": 1.0,
+    "COLD": 0.0,
+    "disagreement": [
+     5,
+     5,
+     5,
+     5
+    ],
+    "active_selected": "mod5",
+    "two_selected": "mod3",
+    "random_selected": "mod3"
+   },
+   "highbit": {
+    "FIXED_MOD4": 0.25,
+    "DEV_SELECT": 0.25,
+    "RANDOM_PROBE": 0.25,
+    "ACTIVE_PROBE": 1.0,
+    "TWO_ACTIVE": 1.0,
+    "ORACLE_P": 1.0,
+    "COLD": 0.0,
+    "disagreement": [
+     5,
+     5,
+     5,
+     5
+    ],
+    "active_selected": "highbit",
+    "two_selected": "highbit",
+    "random_selected": "mod3"
+   },
+   "popcount4": {
+    "FIXED_MOD4": 0.25,
+    "DEV_SELECT": 0.25,
+    "RANDOM_PROBE": 1.0,
+    "ACTIVE_PROBE": 0.375,
+    "TWO_ACTIVE": 1.0,
+    "ORACLE_P": 1.0,
+    "COLD": 0.0,
+    "disagreement": [
+     5,
+     5,
+     5,
+     5
+    ],
+    "active_selected": "mod3",
+    "two_selected": "popcount4",
+    "random_selected": "popcount4"
+   }
+  },
+  {
+   "seed": 10610,
+   "dev_selected": "mod4",
+   "mod4": {
+    "FIXED_MOD4": 1.0,
+    "DEV_SELECT": 1.0,
+    "RANDOM_PROBE": 1.0,
+    "ACTIVE_PROBE": 1.0,
+    "TWO_ACTIVE": 1.0,
+    "ORACLE_P": 1.0,
+    "COLD": 0.0,
+    "disagreement": [
+     5,
+     5,
+     5,
+     5
+    ],
+    "active_selected": "mod4",
+    "two_selected": "mod4",
+    "random_selected": "mod4"
+   },
+   "mod5": {
+    "FIXED_MOD4": 0.375,
+    "DEV_SELECT": 0.375,
+    "RANDOM_PROBE": 0.75,
+    "ACTIVE_PROBE": 0.75,
+    "TWO_ACTIVE": 0.75,
+    "ORACLE_P": 0.75,
+    "COLD": 0.0,
+    "disagreement": [
+     5,
+     5,
+     5,
+     5
+    ],
+    "active_selected": "mod5",
+    "two_selected": "mod5",
+    "random_selected": "mod5"
+   },
+   "mod3": {
+    "FIXED_MOD4": 0.25,
+    "DEV_SELECT": 0.25,
+    "RANDOM_PROBE": 0.25,
+    "ACTIVE_PROBE": 1.0,
+    "TWO_ACTIVE": 1.0,
+    "ORACLE_P": 1.0,
+    "COLD": 0.0,
+    "disagreement": [
+     5,
+     5,
+     5,
+     0
+    ],
+    "active_selected": "mod3",
+    "two_selected": "mod3",
+    "random_selected": "mod4"
+   },
+   "highbit": {
+    "FIXED_MOD4": 0.125,
+    "DEV_SELECT": 0.125,
+    "RANDOM_PROBE": 1.0,
+    "ACTIVE_PROBE": 0.125,
+    "TWO_ACTIVE": 0.125,
+    "ORACLE_P": 1.0,
+    "COLD": 0.0,
+    "disagreement": [
+     5,
+     5,
+     5,
+     5
+    ],
+    "active_selected": "mod4",
+    "two_selected": "mod3",
+    "random_selected": "highbit"
+   },
+   "popcount4": {
+    "FIXED_MOD4": 0.375,
+    "DEV_SELECT": 0.375,
+    "RANDOM_PROBE": 0.125,
+    "ACTIVE_PROBE": 0.125,
+    "TWO_ACTIVE": 0.125,
+    "ORACLE_P": 1.0,
+    "COLD": 0.0,
+    "disagreement": [
+     5,
+     5,
+     5,
+     5
+    ],
+    "active_selected": "mod5",
+    "two_selected": "mod5",
+    "random_selected": "highbit"
+   }
+  },
+  {
+   "seed": 10611,
+   "dev_selected": "mod4",
+   "mod4": {
+    "FIXED_MOD4": 1.0,
+    "DEV_SELECT": 1.0,
+    "RANDOM_PROBE": 1.0,
+    "ACTIVE_PROBE": 1.0,
+    "TWO_ACTIVE": 1.0,
+    "ORACLE_P": 1.0,
+    "COLD": 0.0,
+    "disagreement": [
+     5,
+     5,
+     5,
+     5
+    ],
+    "active_selected": "mod4",
+    "two_selected": "mod4",
+    "random_selected": "mod4"
+   },
+   "mod5": {
+    "FIXED_MOD4": 0.125,
+    "DEV_SELECT": 0.125,
+    "RANDOM_PROBE": 1.0,
+    "ACTIVE_PROBE": 1.0,
+    "TWO_ACTIVE": 1.0,
+    "ORACLE_P": 1.0,
+    "COLD": 0.0,
+    "disagreement": [
+     5,
+     5,
+     5,
+     5
+    ],
+    "active_selected": "mod5",
+    "two_selected": "mod5",
+    "random_selected": "mod5"
+   },
+   "mod3": {
+    "FIXED_MOD4": 0.25,
+    "DEV_SELECT": 0.25,
+    "RANDOM_PROBE": 1.0,
+    "ACTIVE_PROBE": 1.0,
+    "TWO_ACTIVE": 1.0,
+    "ORACLE_P": 1.0,
+    "COLD": 0.0,
+    "disagreement": [
+     5,
+     5,
+     5,
+     5
+    ],
+    "active_selected": "mod3",
+    "two_selected": "mod3",
+    "random_selected": "mod3"
+   },
+   "highbit": {
+    "FIXED_MOD4": 0.25,
+    "DEV_SELECT": 0.25,
+    "RANDOM_PROBE": 1.0,
+    "ACTIVE_PROBE": 1.0,
+    "TWO_ACTIVE": 1.0,
+    "ORACLE_P": 1.0,
+    "COLD": 0.0,
+    "disagreement": [
+     5,
+     5,
+     5,
+     5
+    ],
+    "active_selected": "highbit",
+    "two_selected": "highbit",
+    "random_selected": "highbit"
+   },
+   "popcount4": {
+    "FIXED_MOD4": 0.125,
+    "DEV_SELECT": 0.125,
+    "RANDOM_PROBE": 0.125,
+    "ACTIVE_PROBE": 1.0,
+    "TWO_ACTIVE": 1.0,
+    "ORACLE_P": 1.0,
+    "COLD": 0.0,
+    "disagreement": [
+     5,
+     5,
+     5,
+     5
+    ],
+    "active_selected": "popcount4",
+    "two_selected": "popcount4",
+    "random_selected": "mod4"
+   }
+  },
+  {
+   "seed": 10612,
+   "dev_selected": "mod4",
+   "mod4": {
+    "FIXED_MOD4": 0.875,
+    "DEV_SELECT": 0.875,
+    "RANDOM_PROBE": 0.875,
+    "ACTIVE_PROBE": 0.875,
+    "TWO_ACTIVE": 0.875,
+    "ORACLE_P": 0.875,
+    "COLD": 0.0,
+    "disagreement": [
+     5,
+     5,
+     5,
+     5
+    ],
+    "active_selected": "mod4",
+    "two_selected": "mod4",
+    "random_selected": "mod4"
+   },
+   "mod5": {
+    "FIXED_MOD4": 0.25,
+    "DEV_SELECT": 0.25,
+    "RANDOM_PROBE": 0.25,
+    "ACTIVE_PROBE": 1.0,
+    "TWO_ACTIVE": 1.0,
+    "ORACLE_P": 1.0,
+    "COLD": 0.0,
+    "disagreement": [
+     5,
+     5,
+     5,
+     5
+    ],
+    "active_selected": "mod5",
+    "two_selected": "mod5",
+    "random_selected": "mod4"
+   },
+   "mod3": {
+    "FIXED_MOD4": 0.125,
+    "DEV_SELECT": 0.125,
+    "RANDOM_PROBE": 1.0,
+    "ACTIVE_PROBE": 1.0,
+    "TWO_ACTIVE": 1.0,
+    "ORACLE_P": 1.0,
+    "COLD": 0.0,
+    "disagreement": [
+     5,
+     5,
+     5,
+     5
+    ],
+    "active_selected": "mod3",
+    "two_selected": "mod3",
+    "random_selected": "mod3"
+   },
+   "highbit": {
+    "FIXED_MOD4": 0.125,
+    "DEV_SELECT": 0.125,
+    "RANDOM_PROBE": 1.0,
+    "ACTIVE_PROBE": 1.0,
+    "TWO_ACTIVE": 1.0,
+    "ORACLE_P": 1.0,
+    "COLD": 0.0,
+    "disagreement": [
+     5,
+     5,
+     5,
+     5
+    ],
+    "active_selected": "highbit",
+    "two_selected": "highbit",
+    "random_selected": "highbit"
+   },
+   "popcount4": {
+    "FIXED_MOD4": 0.125,
+    "DEV_SELECT": 0.125,
+    "RANDOM_PROBE": 0.125,
+    "ACTIVE_PROBE": 0.25,
+    "TWO_ACTIVE": 1.0,
+    "ORACLE_P": 1.0,
+    "COLD": 0.0,
+    "disagreement": [
+     5,
+     5,
+     5,
+     5
+    ],
+    "active_selected": "highbit",
+    "two_selected": "popcount4",
+    "random_selected": "mod4"
+   }
+  },
+  {
+   "seed": 10613,
+   "dev_selected": "mod4",
+   "mod4": {
+    "FIXED_MOD4": 1.0,
+    "DEV_SELECT": 1.0,
+    "RANDOM_PROBE": 1.0,
+    "ACTIVE_PROBE": 1.0,
+    "TWO_ACTIVE": 1.0,
+    "ORACLE_P": 1.0,
+    "COLD": 0.0,
+    "disagreement": [
+     5,
+     5,
+     5,
+     5
+    ],
+    "active_selected": "mod4",
+    "two_selected": "mod4",
+    "random_selected": "mod4"
+   },
+   "mod5": {
+    "FIXED_MOD4": 0.125,
+    "DEV_SELECT": 0.125,
+    "RANDOM_PROBE": 1.0,
+    "ACTIVE_PROBE": 1.0,
+    "TWO_ACTIVE": 1.0,
+    "ORACLE_P": 1.0,
+    "COLD": 0.0,
+    "disagreement": [
+     5,
+     5,
+     5,
+     5
+    ],
+    "active_selected": "mod5",
+    "two_selected": "mod5",
+    "random_selected": "mod5"
+   },
+   "mod3": {
+    "FIXED_MOD4": 0.5,
+    "DEV_SELECT": 0.5,
+    "RANDOM_PROBE": 1.0,
+    "ACTIVE_PROBE": 1.0,
+    "TWO_ACTIVE": 1.0,
+    "ORACLE_P": 1.0,
+    "COLD": 0.0,
+    "disagreement": [
+     5,
+     5,
+     5,
+     5
+    ],
+    "active_selected": "mod3",
+    "two_selected": "mod3",
+    "random_selected": "mod3"
+   },
+   "highbit": {
+    "FIXED_MOD4": 0.125,
+    "DEV_SELECT": 0.125,
+    "RANDOM_PROBE": 0.125,
+    "ACTIVE_PROBE": 1.0,
+    "TWO_ACTIVE": 1.0,
+    "ORACLE_P": 1.0,
+    "COLD": 0.0,
+    "disagreement": [
+     5,
+     5,
+     5,
+     5
+    ],
+    "active_selected": "highbit",
+    "two_selected": "highbit",
+    "random_selected": "mod3"
+   },
+   "popcount4": {
+    "FIXED_MOD4": 0.125,
+    "DEV_SELECT": 0.125,
+    "RANDOM_PROBE": 1.0,
+    "ACTIVE_PROBE": 1.0,
+    "TWO_ACTIVE": 1.0,
+    "ORACLE_P": 1.0,
+    "COLD": 0.0,
+    "disagreement": [
+     5,
+     5,
+     5,
+     5
+    ],
+    "active_selected": "popcount4",
+    "two_selected": "popcount4",
+    "random_selected": "popcount4"
+   }
+  },
+  {
+   "seed": 10614,
+   "dev_selected": "mod3",
+   "mod4": {
+    "FIXED_MOD4": 1.0,
+    "DEV_SELECT": 0.125,
+    "RANDOM_PROBE": 1.0,
+    "ACTIVE_PROBE": 1.0,
+    "TWO_ACTIVE": 1.0,
+    "ORACLE_P": 1.0,
+    "COLD": 0.0,
+    "disagreement": [
+     5,
+     5,
+     5,
+     5
+    ],
+    "active_selected": "mod4",
+    "two_selected": "mod4",
+    "random_selected": "mod4"
+   },
+   "mod5": {
+    "FIXED_MOD4": 0.125,
+    "DEV_SELECT": 0.25,
+    "RANDOM_PROBE": 0.75,
+    "ACTIVE_PROBE": 0.75,
+    "TWO_ACTIVE": 0.75,
+    "ORACLE_P": 0.75,
+    "COLD": 0.0,
+    "disagreement": [
+     5,
+     5,
+     5,
+     5
+    ],
+    "active_selected": "mod5",
+    "two_selected": "mod5",
+    "random_selected": "mod5"
+   },
+   "mod3": {
+    "FIXED_MOD4": 0.0,
+    "DEV_SELECT": 1.0,
+    "RANDOM_PROBE": 1.0,
+    "ACTIVE_PROBE": 0.0,
+    "TWO_ACTIVE": 1.0,
+    "ORACLE_P": 1.0,
+    "COLD": 0.0,
+    "disagreement": [
+     5,
+     5,
+     5,
+     5
+    ],
+    "active_selected": "mod4",
+    "two_selected": "mod3",
+    "random_selected": "mod3"
+   },
+   "highbit": {
+    "FIXED_MOD4": 0.375,
+    "DEV_SELECT": 0.375,
+    "RANDOM_PROBE": 1.0,
+    "ACTIVE_PROBE": 1.0,
+    "TWO_ACTIVE": 1.0,
+    "ORACLE_P": 1.0,
+    "COLD": 0.0,
+    "disagreement": [
+     5,
+     5,
+     5,
+     5
+    ],
+    "active_selected": "highbit",
+    "two_selected": "highbit",
+    "random_selected": "highbit"
+   },
+   "popcount4": {
+    "FIXED_MOD4": 0.125,
+    "DEV_SELECT": 0.25,
+    "RANDOM_PROBE": 1.0,
+    "ACTIVE_PROBE": 0.25,
+    "TWO_ACTIVE": 1.0,
+    "ORACLE_P": 1.0,
+    "COLD": 0.0,
+    "disagreement": [
+     5,
+     5,
+     5,
+     5
+    ],
+    "active_selected": "mod3",
+    "two_selected": "popcount4",
+    "random_selected": "popcount4"
+   }
+  },
+  {
+   "seed": 10615,
+   "dev_selected": "mod4",
+   "mod4": {
+    "FIXED_MOD4": 1.0,
+    "DEV_SELECT": 1.0,
+    "RANDOM_PROBE": 1.0,
+    "ACTIVE_PROBE": 1.0,
+    "TWO_ACTIVE": 1.0,
+    "ORACLE_P": 1.0,
+    "COLD": 0.0,
+    "disagreement": [
+     5,
+     5,
+     5,
+     5
+    ],
+    "active_selected": "mod4",
+    "two_selected": "mod4",
+    "random_selected": "mod4"
+   },
+   "mod5": {
+    "FIXED_MOD4": 0.0,
+    "DEV_SELECT": 0.0,
+    "RANDOM_PROBE": 1.0,
+    "ACTIVE_PROBE": 1.0,
+    "TWO_ACTIVE": 1.0,
+    "ORACLE_P": 1.0,
+    "COLD": 0.0,
+    "disagreement": [
+     5,
+     5,
+     5,
+     5
+    ],
+    "active_selected": "mod5",
+    "two_selected": "mod5",
+    "random_selected": "mod5"
+   },
+   "mod3": {
+    "FIXED_MOD4": 0.125,
+    "DEV_SELECT": 0.125,
+    "RANDOM_PROBE": 1.0,
+    "ACTIVE_PROBE": 1.0,
+    "TWO_ACTIVE": 1.0,
+    "ORACLE_P": 1.0,
+    "COLD": 0.0,
+    "disagreement": [
+     5,
+     5,
+     5,
+     5
+    ],
+    "active_selected": "mod3",
+    "two_selected": "mod3",
+    "random_selected": "mod3"
+   },
+   "highbit": {
+    "FIXED_MOD4": 0.0,
+    "DEV_SELECT": 0.0,
+    "RANDOM_PROBE": 1.0,
+    "ACTIVE_PROBE": 1.0,
+    "TWO_ACTIVE": 1.0,
+    "ORACLE_P": 1.0,
+    "COLD": 0.0,
+    "disagreement": [
+     5,
+     5,
+     5,
+     5
+    ],
+    "active_selected": "highbit",
+    "two_selected": "highbit",
+    "random_selected": "highbit"
+   },
+   "popcount4": {
+    "FIXED_MOD4": 0.25,
+    "DEV_SELECT": 0.25,
+    "RANDOM_PROBE": 1.0,
+    "ACTIVE_PROBE": 1.0,
+    "TWO_ACTIVE": 1.0,
+    "ORACLE_P": 1.0,
+    "COLD": 0.0,
+    "disagreement": [
+     5,
+     5,
+     0,
+     5
+    ],
+    "active_selected": "popcount4",
+    "two_selected": "popcount4",
+    "random_selected": "popcount4"
+   }
+  },
+  {
+   "seed": 10616,
+   "dev_selected": "mod4",
+   "mod4": {
+    "FIXED_MOD4": 1.0,
+    "DEV_SELECT": 1.0,
+    "RANDOM_PROBE": 1.0,
+    "ACTIVE_PROBE": 1.0,
+    "TWO_ACTIVE": 1.0,
+    "ORACLE_P": 1.0,
+    "COLD": 0.0,
+    "disagreement": [
+     5,
+     5,
+     0,
+     5
+    ],
+    "active_selected": "mod4",
+    "two_selected": "mod4",
+    "random_selected": "mod4"
+   },
+   "mod5": {
+    "FIXED_MOD4": 0.25,
+    "DEV_SELECT": 0.25,
+    "RANDOM_PROBE": 1.0,
+    "ACTIVE_PROBE": 1.0,
+    "TWO_ACTIVE": 1.0,
+    "ORACLE_P": 1.0,
+    "COLD": 0.0,
+    "disagreement": [
+     5,
+     5,
+     5,
+     5
+    ],
+    "active_selected": "mod5",
+    "two_selected": "mod5",
+    "random_selected": "mod5"
+   },
+   "mod3": {
+    "FIXED_MOD4": 0.125,
+    "DEV_SELECT": 0.125,
+    "RANDOM_PROBE": 0.125,
+    "ACTIVE_PROBE": 1.0,
+    "TWO_ACTIVE": 1.0,
+    "ORACLE_P": 1.0,
+    "COLD": 0.0,
+    "disagreement": [
+     5,
+     5,
+     5,
+     5
+    ],
+    "active_selected": "mod3",
+    "two_selected": "mod3",
+    "random_selected": "mod4"
+   },
+   "highbit": {
+    "FIXED_MOD4": 0.125,
+    "DEV_SELECT": 0.125,
+    "RANDOM_PROBE": 0.5,
+    "ACTIVE_PROBE": 0.125,
+    "TWO_ACTIVE": 0.125,
+    "ORACLE_P": 1.0,
+    "COLD": 0.0,
+    "disagreement": [
+     5,
+     5,
+     5,
+     5
+    ],
+    "active_selected": "mod5",
+    "two_selected": "mod5",
+    "random_selected": "mod3"
+   },
+   "popcount4": {
+    "FIXED_MOD4": 0.375,
+    "DEV_SELECT": 0.375,
+    "RANDOM_PROBE": 1.0,
+    "ACTIVE_PROBE": 0.375,
+    "TWO_ACTIVE": 0.375,
+    "ORACLE_P": 1.0,
+    "COLD": 0.0,
+    "disagreement": [
+     5,
+     5,
+     5,
+     5
+    ],
+    "active_selected": "mod4",
+    "two_selected": "mod4",
+    "random_selected": "popcount4"
+   }
+  },
+  {
+   "seed": 10617,
+   "dev_selected": "mod4",
+   "mod4": {
+    "FIXED_MOD4": 1.0,
+    "DEV_SELECT": 1.0,
+    "RANDOM_PROBE": 1.0,
+    "ACTIVE_PROBE": 1.0,
+    "TWO_ACTIVE": 1.0,
+    "ORACLE_P": 1.0,
+    "COLD": 0.0,
+    "disagreement": [
+     5,
+     5,
+     5,
+     5
+    ],
+    "active_selected": "mod4",
+    "two_selected": "mod4",
+    "random_selected": "mod4"
+   },
+   "mod5": {
+    "FIXED_MOD4": 0.125,
+    "DEV_SELECT": 0.125,
+    "RANDOM_PROBE": 0.125,
+    "ACTIVE_PROBE": 1.0,
+    "TWO_ACTIVE": 1.0,
+    "ORACLE_P": 1.0,
+    "COLD": 0.0,
+    "disagreement": [
+     5,
+     5,
+     5,
+     5
+    ],
+    "active_selected": "mod5",
+    "two_selected": "mod5",
+    "random_selected": "mod4"
+   },
+   "mod3": {
+    "FIXED_MOD4": 0.375,
+    "DEV_SELECT": 0.375,
+    "RANDOM_PROBE": 0.375,
+    "ACTIVE_PROBE": 1.0,
+    "TWO_ACTIVE": 1.0,
+    "ORACLE_P": 1.0,
+    "COLD": 0.0,
+    "disagreement": [
+     5,
+     5,
+     5,
+     5
+    ],
+    "active_selected": "mod3",
+    "two_selected": "mod3",
+    "random_selected": "mod4"
+   },
+   "highbit": {
+    "FIXED_MOD4": 0.375,
+    "DEV_SELECT": 0.375,
+    "RANDOM_PROBE": 1.0,
+    "ACTIVE_PROBE": 1.0,
+    "TWO_ACTIVE": 1.0,
+    "ORACLE_P": 1.0,
+    "COLD": 0.0,
+    "disagreement": [
+     5,
+     5,
+     5,
+     5
+    ],
+    "active_selected": "highbit",
+    "two_selected": "highbit",
+    "random_selected": "highbit"
+   },
+   "popcount4": {
+    "FIXED_MOD4": 0.0,
+    "DEV_SELECT": 0.0,
+    "RANDOM_PROBE": 0.0,
+    "ACTIVE_PROBE": 0.0,
+    "TWO_ACTIVE": 1.0,
+    "ORACLE_P": 1.0,
+    "COLD": 0.0,
+    "disagreement": [
+     5,
+     0,
+     5,
+     5
+    ],
+    "active_selected": "mod4",
+    "two_selected": "popcount4",
+    "random_selected": "mod4"
+   }
+  },
+  {
+   "seed": 10618,
+   "dev_selected": "mod4",
+   "mod4": {
+    "FIXED_MOD4": 1.0,
+    "DEV_SELECT": 1.0,
+    "RANDOM_PROBE": 1.0,
+    "ACTIVE_PROBE": 1.0,
+    "TWO_ACTIVE": 1.0,
+    "ORACLE_P": 1.0,
+    "COLD": 0.0,
+    "disagreement": [
+     5,
+     5,
+     5,
+     5
+    ],
+    "active_selected": "mod4",
+    "two_selected": "mod4",
+    "random_selected": "mod4"
+   },
+   "mod5": {
+    "FIXED_MOD4": 0.0,
+    "DEV_SELECT": 0.0,
+    "RANDOM_PROBE": 0.0,
+    "ACTIVE_PROBE": 1.0,
+    "TWO_ACTIVE": 1.0,
+    "ORACLE_P": 1.0,
+    "COLD": 0.0,
+    "disagreement": [
+     5,
+     5,
+     0,
+     5
+    ],
+    "active_selected": "mod5",
+    "two_selected": "mod5",
+    "random_selected": "mod4"
+   },
+   "mod3": {
+    "FIXED_MOD4": 0.5,
+    "DEV_SELECT": 0.5,
+    "RANDOM_PROBE": 1.0,
+    "ACTIVE_PROBE": 1.0,
+    "TWO_ACTIVE": 1.0,
+    "ORACLE_P": 1.0,
+    "COLD": 0.0,
+    "disagreement": [
+     5,
+     5,
+     5,
+     5
+    ],
+    "active_selected": "mod3",
+    "two_selected": "mod3",
+    "random_selected": "mod3"
+   },
+   "highbit": {
+    "FIXED_MOD4": 0.125,
+    "DEV_SELECT": 0.125,
+    "RANDOM_PROBE": 1.0,
+    "ACTIVE_PROBE": 0.25,
+    "TWO_ACTIVE": 0.25,
+    "ORACLE_P": 1.0,
+    "COLD": 0.0,
+    "disagreement": [
+     5,
+     5,
+     5,
+     5
+    ],
+    "active_selected": "mod5",
+    "two_selected": "mod5",
+    "random_selected": "highbit"
+   },
+   "popcount4": {
+    "FIXED_MOD4": 0.125,
+    "DEV_SELECT": 0.125,
+    "RANDOM_PROBE": 0.125,
+    "ACTIVE_PROBE": 0.25,
+    "TWO_ACTIVE": 0.25,
+    "ORACLE_P": 1.0,
+    "COLD": 0.0,
+    "disagreement": [
+     5,
+     0,
+     5,
+     5
+    ],
+    "active_selected": "highbit",
+    "two_selected": "highbit",
+    "random_selected": "mod4"
+   }
+  },
+  {
+   "seed": 10619,
+   "dev_selected": "mod4",
+   "mod4": {
+    "FIXED_MOD4": 1.0,
+    "DEV_SELECT": 1.0,
+    "RANDOM_PROBE": 1.0,
+    "ACTIVE_PROBE": 1.0,
+    "TWO_ACTIVE": 1.0,
+    "ORACLE_P": 1.0,
+    "COLD": 0.0,
+    "disagreement": [
+     5,
+     5,
+     5,
+     5
+    ],
+    "active_selected": "mod4",
+    "two_selected": "mod4",
+    "random_selected": "mod4"
+   },
+   "mod5": {
+    "FIXED_MOD4": 0.375,
+    "DEV_SELECT": 0.375,
+    "RANDOM_PROBE": 0.375,
+    "ACTIVE_PROBE": 0.375,
+    "TWO_ACTIVE": 0.75,
+    "ORACLE_P": 0.75,
+    "COLD": 0.0,
+    "disagreement": [
+     5,
+     5,
+     5,
+     5
+    ],
+    "active_selected": "mod4",
+    "two_selected": "mod5",
+    "random_selected": "mod4"
+   },
+   "mod3": {
+    "FIXED_MOD4": 0.5,
+    "DEV_SELECT": 0.5,
+    "RANDOM_PROBE": 1.0,
+    "ACTIVE_PROBE": 1.0,
+    "TWO_ACTIVE": 1.0,
+    "ORACLE_P": 1.0,
+    "COLD": 0.0,
+    "disagreement": [
+     5,
+     5,
+     4,
+     5
+    ],
+    "active_selected": "mod3",
+    "two_selected": "mod3",
+    "random_selected": "mod3"
+   },
+   "highbit": {
+    "FIXED_MOD4": 0.25,
+    "DEV_SELECT": 0.25,
+    "RANDOM_PROBE": 1.0,
+    "ACTIVE_PROBE": 1.0,
+    "TWO_ACTIVE": 1.0,
+    "ORACLE_P": 1.0,
+    "COLD": 0.0,
+    "disagreement": [
+     5,
+     5,
+     5,
+     5
+    ],
+    "active_selected": "highbit",
+    "two_selected": "highbit",
+    "random_selected": "highbit"
+   },
+   "popcount4": {
+    "FIXED_MOD4": 0.125,
+    "DEV_SELECT": 0.125,
+    "RANDOM_PROBE": 1.0,
+    "ACTIVE_PROBE": 1.0,
+    "TWO_ACTIVE": 1.0,
+    "ORACLE_P": 1.0,
+    "COLD": 0.0,
+    "disagreement": [
+     5,
+     5,
+     5,
+     5
+    ],
+    "active_selected": "popcount4",
+    "two_selected": "popcount4",
+    "random_selected": "popcount4"
+   }
+  },
+  {
+   "seed": 10620,
+   "dev_selected": "mod4",
+   "mod4": {
+    "FIXED_MOD4": 1.0,
+    "DEV_SELECT": 1.0,
+    "RANDOM_PROBE": 1.0,
+    "ACTIVE_PROBE": 1.0,
+    "TWO_ACTIVE": 1.0,
+    "ORACLE_P": 1.0,
+    "COLD": 0.0,
+    "disagreement": [
+     5,
+     5,
+     5,
+     5
+    ],
+    "active_selected": "mod4",
+    "two_selected": "mod4",
+    "random_selected": "mod4"
+   },
+   "mod5": {
+    "FIXED_MOD4": 0.25,
+    "DEV_SELECT": 0.25,
+    "RANDOM_PROBE": 1.0,
+    "ACTIVE_PROBE": 1.0,
+    "TWO_ACTIVE": 1.0,
+    "ORACLE_P": 1.0,
+    "COLD": 0.0,
+    "disagreement": [
+     5,
+     5,
+     5,
+     5
+    ],
+    "active_selected": "mod5",
+    "two_selected": "mod5",
+    "random_selected": "mod5"
+   },
+   "mod3": {
+    "FIXED_MOD4": 0.125,
+    "DEV_SELECT": 0.125,
+    "RANDOM_PROBE": 0.125,
+    "ACTIVE_PROBE": 1.0,
+    "TWO_ACTIVE": 1.0,
+    "ORACLE_P": 1.0,
+    "COLD": 0.0,
+    "disagreement": [
+     5,
+     5,
+     5,
+     5
+    ],
+    "active_selected": "mod3",
+    "two_selected": "mod3",
+    "random_selected": "mod4"
+   },
+   "highbit": {
+    "FIXED_MOD4": 0.5,
+    "DEV_SELECT": 0.5,
+    "RANDOM_PROBE": 0.5,
+    "ACTIVE_PROBE": 0.5,
+    "TWO_ACTIVE": 1.0,
+    "ORACLE_P": 1.0,
+    "COLD": 0.0,
+    "disagreement": [
+     5,
+     5,
+     5,
+     5
+    ],
+    "active_selected": "mod4",
+    "two_selected": "highbit",
+    "random_selected": "mod3"
+   },
+   "popcount4": {
+    "FIXED_MOD4": 0.125,
+    "DEV_SELECT": 0.125,
+    "RANDOM_PROBE": 0.375,
+    "ACTIVE_PROBE": 0.375,
+    "TWO_ACTIVE": 0.375,
+    "ORACLE_P": 1.0,
+    "COLD": 0.0,
+    "disagreement": [
+     5,
+     5,
+     5,
+     5
+    ],
+    "active_selected": "highbit",
+    "two_selected": "highbit",
+    "random_selected": "highbit"
+   }
+  },
+  {
+   "seed": 10621,
+   "dev_selected": "mod4",
+   "mod4": {
+    "FIXED_MOD4": 1.0,
+    "DEV_SELECT": 1.0,
+    "RANDOM_PROBE": 1.0,
+    "ACTIVE_PROBE": 1.0,
+    "TWO_ACTIVE": 1.0,
+    "ORACLE_P": 1.0,
+    "COLD": 0.0,
+    "disagreement": [
+     5,
+     5,
+     5,
+     5
+    ],
+    "active_selected": "mod4",
+    "two_selected": "mod4",
+    "random_selected": "mod4"
+   },
+   "mod5": {
+    "FIXED_MOD4": 0.25,
+    "DEV_SELECT": 0.25,
+    "RANDOM_PROBE": 1.0,
+    "ACTIVE_PROBE": 0.25,
+    "TWO_ACTIVE": 1.0,
+    "ORACLE_P": 1.0,
+    "COLD": 0.0,
+    "disagreement": [
+     5,
+     5,
+     5,
+     5
+    ],
+    "active_selected": "mod4",
+    "two_selected": "mod5",
+    "random_selected": "mod5"
+   },
+   "mod3": {
+    "FIXED_MOD4": 0.25,
+    "DEV_SELECT": 0.25,
+    "RANDOM_PROBE": 1.0,
+    "ACTIVE_PROBE": 1.0,
+    "TWO_ACTIVE": 1.0,
+    "ORACLE_P": 1.0,
+    "COLD": 0.0,
+    "disagreement": [
+     5,
+     5,
+     5,
+     5
+    ],
+    "active_selected": "mod3",
+    "two_selected": "mod3",
+    "random_selected": "mod3"
+   },
+   "highbit": {
+    "FIXED_MOD4": 0.375,
+    "DEV_SELECT": 0.375,
+    "RANDOM_PROBE": 1.0,
+    "ACTIVE_PROBE": 0.25,
+    "TWO_ACTIVE": 1.0,
+    "ORACLE_P": 1.0,
+    "COLD": 0.0,
+    "disagreement": [
+     5,
+     5,
+     5,
+     5
+    ],
+    "active_selected": "mod3",
+    "two_selected": "highbit",
+    "random_selected": "highbit"
+   },
+   "popcount4": {
+    "FIXED_MOD4": 0.375,
+    "DEV_SELECT": 0.375,
+    "RANDOM_PROBE": 0.375,
+    "ACTIVE_PROBE": 0.375,
+    "TWO_ACTIVE": 1.0,
+    "ORACLE_P": 1.0,
+    "COLD": 0.0,
+    "disagreement": [
+     5,
+     5,
+     5,
+     5
+    ],
+    "active_selected": "mod4",
+    "two_selected": "popcount4",
+    "random_selected": "mod4"
+   }
+  },
+  {
+   "seed": 10622,
+   "dev_selected": "mod4",
+   "mod4": {
+    "FIXED_MOD4": 1.0,
+    "DEV_SELECT": 1.0,
+    "RANDOM_PROBE": 1.0,
+    "ACTIVE_PROBE": 1.0,
+    "TWO_ACTIVE": 1.0,
+    "ORACLE_P": 1.0,
+    "COLD": 0.0,
+    "disagreement": [
+     5,
+     5,
+     5,
+     5
+    ],
+    "active_selected": "mod4",
+    "two_selected": "mod4",
+    "random_selected": "mod4"
+   },
+   "mod5": {
+    "FIXED_MOD4": 0.25,
+    "DEV_SELECT": 0.25,
+    "RANDOM_PROBE": 1.0,
+    "ACTIVE_PROBE": 1.0,
+    "TWO_ACTIVE": 1.0,
+    "ORACLE_P": 1.0,
+    "COLD": 0.0,
+    "disagreement": [
+     5,
+     5,
+     5,
+     5
+    ],
+    "active_selected": "mod5",
+    "two_selected": "mod5",
+    "random_selected": "mod5"
+   },
+   "mod3": {
+    "FIXED_MOD4": 0.125,
+    "DEV_SELECT": 0.125,
+    "RANDOM_PROBE": 1.0,
+    "ACTIVE_PROBE": 1.0,
+    "TWO_ACTIVE": 1.0,
+    "ORACLE_P": 1.0,
+    "COLD": 0.0,
+    "disagreement": [
+     5,
+     5,
+     5,
+     5
+    ],
+    "active_selected": "mod3",
+    "two_selected": "mod3",
+    "random_selected": "mod3"
+   },
+   "highbit": {
+    "FIXED_MOD4": 0.25,
+    "DEV_SELECT": 0.25,
+    "RANDOM_PROBE": 1.0,
+    "ACTIVE_PROBE": 0.25,
+    "TWO_ACTIVE": 1.0,
+    "ORACLE_P": 1.0,
+    "COLD": 0.0,
+    "disagreement": [
+     5,
+     5,
+     5,
+     5
+    ],
+    "active_selected": "mod3",
+    "two_selected": "highbit",
+    "random_selected": "highbit"
+   },
+   "popcount4": {
+    "FIXED_MOD4": 0.125,
+    "DEV_SELECT": 0.125,
+    "RANDOM_PROBE": 0.125,
+    "ACTIVE_PROBE": 0.25,
+    "TWO_ACTIVE": 1.0,
+    "ORACLE_P": 1.0,
+    "COLD": 0.0,
+    "disagreement": [
+     5,
+     5,
+     5,
+     5
+    ],
+    "active_selected": "mod5",
+    "two_selected": "popcount4",
+    "random_selected": "mod4"
+   }
+  },
+  {
+   "seed": 10623,
+   "dev_selected": "mod4",
+   "mod4": {
+    "FIXED_MOD4": 1.0,
+    "DEV_SELECT": 1.0,
+    "RANDOM_PROBE": 1.0,
+    "ACTIVE_PROBE": 1.0,
+    "TWO_ACTIVE": 1.0,
+    "ORACLE_P": 1.0,
+    "COLD": 0.0,
+    "disagreement": [
+     5,
+     5,
+     5,
+     5
+    ],
+    "active_selected": "mod4",
+    "two_selected": "mod4",
+    "random_selected": "mod4"
+   },
+   "mod5": {
+    "FIXED_MOD4": 0.5,
+    "DEV_SELECT": 0.5,
+    "RANDOM_PROBE": 0.5,
+    "ACTIVE_PROBE": 1.0,
+    "TWO_ACTIVE": 1.0,
+    "ORACLE_P": 1.0,
+    "COLD": 0.0,
+    "disagreement": [
+     5,
+     5,
+     5,
+     5
+    ],
+    "active_selected": "mod5",
+    "two_selected": "mod5",
+    "random_selected": "mod4"
+   },
+   "mod3": {
+    "FIXED_MOD4": 0.5,
+    "DEV_SELECT": 0.5,
+    "RANDOM_PROBE": 1.0,
+    "ACTIVE_PROBE": 1.0,
+    "TWO_ACTIVE": 1.0,
+    "ORACLE_P": 1.0,
+    "COLD": 0.0,
+    "disagreement": [
+     5,
+     5,
+     5,
+     5
+    ],
+    "active_selected": "mod3",
+    "two_selected": "mod3",
+    "random_selected": "mod3"
+   },
+   "highbit": {
+    "FIXED_MOD4": 0.375,
+    "DEV_SELECT": 0.375,
+    "RANDOM_PROBE": 0.375,
+    "ACTIVE_PROBE": 0.25,
+    "TWO_ACTIVE": 1.0,
+    "ORACLE_P": 1.0,
+    "COLD": 0.0,
+    "disagreement": [
+     5,
+     5,
+     5,
+     5
+    ],
+    "active_selected": "mod5",
+    "two_selected": "highbit",
+    "random_selected": "mod4"
+   },
+   "popcount4": {
+    "FIXED_MOD4": 0.0,
+    "DEV_SELECT": 0.0,
+    "RANDOM_PROBE": 0.0,
+    "ACTIVE_PROBE": 1.0,
+    "TWO_ACTIVE": 1.0,
+    "ORACLE_P": 1.0,
+    "COLD": 0.0,
+    "disagreement": [
+     5,
+     4,
+     5,
+     5
+    ],
+    "active_selected": "popcount4",
+    "two_selected": "popcount4",
+    "random_selected": "mod4"
+   }
+  },
+  {
+   "seed": 10624,
+   "dev_selected": "mod4",
+   "mod4": {
+    "FIXED_MOD4": 1.0,
+    "DEV_SELECT": 1.0,
+    "RANDOM_PROBE": 1.0,
+    "ACTIVE_PROBE": 1.0,
+    "TWO_ACTIVE": 1.0,
+    "ORACLE_P": 1.0,
+    "COLD": 0.0,
+    "disagreement": [
+     5,
+     5,
+     5,
+     5
+    ],
+    "active_selected": "mod4",
+    "two_selected": "mod4",
+    "random_selected": "mod4"
+   },
+   "mod5": {
+    "FIXED_MOD4": 0.0,
+    "DEV_SELECT": 0.0,
+    "RANDOM_PROBE": 0.75,
+    "ACTIVE_PROBE": 0.75,
+    "TWO_ACTIVE": 0.75,
+    "ORACLE_P": 0.75,
+    "COLD": 0.0,
+    "disagreement": [
+     5,
+     5,
+     5,
+     5
+    ],
+    "active_selected": "mod5",
+    "two_selected": "mod5",
+    "random_selected": "mod5"
+   },
+   "mod3": {
+    "FIXED_MOD4": 0.25,
+    "DEV_SELECT": 0.25,
+    "RANDOM_PROBE": 0.875,
+    "ACTIVE_PROBE": 0.875,
+    "TWO_ACTIVE": 0.875,
+    "ORACLE_P": 0.875,
+    "COLD": 0.0,
+    "disagreement": [
+     5,
+     5,
+     0,
+     5
+    ],
+    "active_selected": "mod3",
+    "two_selected": "mod3",
+    "random_selected": "mod3"
+   },
+   "highbit": {
+    "FIXED_MOD4": 0.375,
+    "DEV_SELECT": 0.375,
+    "RANDOM_PROBE": 0.375,
+    "ACTIVE_PROBE": 0.375,
+    "TWO_ACTIVE": 1.0,
+    "ORACLE_P": 1.0,
+    "COLD": 0.0,
+    "disagreement": [
+     5,
+     5,
+     5,
+     5
+    ],
+    "active_selected": "mod4",
+    "two_selected": "highbit",
+    "random_selected": "mod4"
+   },
+   "popcount4": {
+    "FIXED_MOD4": 0.25,
+    "DEV_SELECT": 0.25,
+    "RANDOM_PROBE": 0.25,
+    "ACTIVE_PROBE": 0.25,
+    "TWO_ACTIVE": 1.0,
+    "ORACLE_P": 1.0,
+    "COLD": 0.0,
+    "disagreement": [
+     5,
+     5,
+     5,
+     5
+    ],
+    "active_selected": "mod4",
+    "two_selected": "popcount4",
+    "random_selected": "mod4"
+   }
+  }
+ ],
+ "limitations": [
+  "Constructed microcosm; five candidate partitions.",
+  "Probe selection uses unlabeled disagreement; the probe label is revealed after selection.",
+  "No external live engine reproduction; count 0.",
+  "The same team writes the generator, baselines and engine."
+ ],
+ "host": "Linux-7.0.0-44-generic-x86_64-with-glibc2.43",
+ "wall_seconds": 9.4
+}

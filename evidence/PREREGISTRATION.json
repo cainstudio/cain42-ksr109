@@ -1,0 +1,46 @@
+{
+  "schema": "cain43.ksr109.preregistration.v1",
+  "campaign_id": "KSR-109",
+  "project": "CAIN-43 VISION",
+  "title": "ACTIVE-PROBE: query-by-committee probe design for partition identification, one and two probes",
+  "created_utc": "2026-12-08T03:20:00Z",
+  "status": "FROZEN BEFORE EXECUTION",
+  "status_line": "AGI: NOT ESTABLISHED · RSI: EXPERIMENTAL · LEVEL E: NOT ESTABLISHED",
+  "numbering_rationale": "KSR-108 is claimed by a concurrent G2/G3 regime-shift experiment; KSR-109 is free.",
+  "diagnosis_from_ksr107": "A single arbitrary probe produced +0.4422 over the fixed prior but remained -0.2822 below the oracle because the probe did not always identify the partition. KSR-109 selects the probe whose unlabeled query points maximally disagree across candidate priors (query-by-committee), and tests one and two probes.",
+  "mechanism": "For each task in a 4-task probe pool, predict the query outputs under every candidate partition prior. Score the task by the number of query positions where the candidate predictions disagree. Reveal only the selected probe's labels; score each candidate prior on it; select the prior with the highest probe accuracy; apply it to the 8-task evaluation set.",
+  "substrate": {
+    "domain": "Z/251 piecewise maps; train+validation below the breakpoint, query above it",
+    "partitions": ["mod4", "mod5", "mod3", "highbit", "popcount4"],
+    "dev_tasks_per_partition": 20,
+    "heldout_tasks_per_family": 12,
+    "probe_pool": 4,
+    "evaluation_tasks": 8,
+    "seeds": 24,
+    "seed_list": [10601, 10602, 10603, 10604, 10605, 10606, 10607, 10608, 10609, 10610, 10611, 10612, 10613, 10614, 10615, 10616, 10617, 10618, 10619, 10620, 10621, 10622, 10623, 10624]
+  },
+  "arms": ["FIXED_MOD4", "DEV_SELECT", "RANDOM_PROBE", "ACTIVE_PROBE", "TWO_ACTIVE", "ORACLE_P", "COLD"],
+  "hypotheses": {
+    "H1_active_vs_fixed": {"null": "ACTIVE_PROBE equals FIXED_MOD4 on the pooled non-mod4 evaluation tasks.", "alternative": "ACTIVE_PROBE > FIXED_MOD4.", "sesoi": 0.05},
+    "H2_active_vs_random_probe": {"null": "ACTIVE_PROBE equals RANDOM_PROBE.", "alternative": "ACTIVE_PROBE > RANDOM_PROBE.", "sesoi": 0.05},
+    "H3_active_vs_oracle": {"null": "ACTIVE_PROBE is inferior to ORACLE_P by more than the SESOI.", "alternative": "ACTIVE_PROBE is non-inferior to ORACLE_P within the SESOI.", "sesoi": 0.05},
+    "H4_two_vs_one": {"null": "TWO_ACTIVE equals ACTIVE_PROBE.", "alternative": "TWO_ACTIVE > ACTIVE_PROBE.", "sesoi": 0.05},
+    "H5_two_vs_oracle": {"null": "TWO_ACTIVE is inferior to ORACLE_P by more than the SESOI.", "alternative": "TWO_ACTIVE is non-inferior to ORACLE_P within the SESOI.", "sesoi": 0.05},
+    "H6_no_harm_mod4": {"null": "ACTIVE_PROBE is inferior to FIXED_MOD4 on mod4 by more than the SESOI.", "alternative": "ACTIVE_PROBE is non-inferior on mod4.", "sesoi": 0.05},
+    "H7_two_vs_random": {"null": "TWO_ACTIVE equals RANDOM_PROBE.", "alternative": "TWO_ACTIVE > RANDOM_PROBE.", "sesoi": 0.05}
+  },
+  "analysis": {
+    "primary": "paired two-sided test across 24 seeds; exact/Monte-Carlo sign-flip for zero-variance differences; Holm over H1-H7",
+    "effect_unit": "proportion of the 8 evaluation tasks solved",
+    "sesoi": 0.05,
+    "negative_controls": ["FIXED_MOD4", "DEV_SELECT", "RANDOM_PROBE", "COLD"],
+    "stopping_rule": "one frozen execution; no arm added or removed after execution"
+  },
+  "limitations": [
+    "Constructed microcosm; five candidate partitions; one generator family.",
+    "Probe selection uses unlabeled disagreement, not labels; the probe label is revealed only after selection.",
+    "No external reviewer for this campaign; the Amanda attestation does not cover it.",
+    "No external live engine reproduction; count 0.",
+    "The same team writes the generator, baselines and engine."
+  ]
+}

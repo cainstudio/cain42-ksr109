@@ -1,0 +1,7 @@
+{
+ "schema": "cain43.ksr109.verification.v1",
+ "checks": 53,
+ "failures": [],
+ "verdict": "PASS",
+ "meaning": "Record integrity and arithmetic recomputation only. Not scientific truth. Not independent reproduction."
+}

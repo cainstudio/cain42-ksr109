@@ -1,0 +1,1375 @@
+{
+ "schema": "cain43.ksr106.results.v1",
+ "campaign_id": "KSR-106",
+ "project": "CAIN-43 VISION",
+ "generated_at": "2026-12-08T02:53:58Z",
+ "status_line": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "external_reproduction": 0,
+ "external_review": "1 VERIFIED SCOPED ATTESTATION",
+ "preregistration_sha256": "7a140ce7d7da8d224e0121f97a1567d16e5d579a018d7392e3c70a37b3b77cc9",
+ "seeds": [
+  10601,
+  10602,
+  10603,
+  10604,
+  10605,
+  10606,
+  10607,
+  10608,
+  10609,
+  10610,
+  10611,
+  10612,
+  10613,
+  10614,
+  10615,
+  10616,
+  10617,
+  10618,
+  10619,
+  10620,
+  10621,
+  10622,
+  10623,
+  10624
+ ],
+ "parts": [
+  "mod4",
+  "mod5",
+  "mod3",
+  "highbit",
+  "popcount4"
+ ],
+ "tests": {
+  "A1_replication_vs_global": {
+   "mean_diff": 0.9965277777777778,
+   "sd_diff": 0.0170103454359943,
+   "ci95_t": [
+    0.9893449388527117,
+    1.003710616702844
+   ],
+   "p_two_sided": 2.2059969392400347e-42,
+   "p_holm": 1.7647975513920278e-41,
+   "decision": "CONFIRMED"
+  },
+  "A2_replication_vs_cold": {
+   "mean_diff": 0.9965277777777778,
+   "sd_diff": 0.0170103454359943,
+   "ci95_t": [
+    0.9893449388527117,
+    1.003710616702844
+   ],
+   "p_two_sided": 2.2059969392400347e-42,
+   "p_holm": 1.7647975513920278e-41,
+   "decision": "CONFIRMED"
+  },
+  "B1_oracle_mod5": {
+   "mean_diff": 0.7291666666666666,
+   "sd_diff": 0.14381365425354595,
+   "ci95_t": [
+    0.668439486397738,
+    0.7898938469355953
+   ],
+   "p_two_sided": 4.099091937603122e-18,
+   "p_holm": 1.639636775041249e-17,
+   "decision": "CONFIRMED"
+  },
+  "B2_oracle_mod3": {
+   "mean_diff": 0.7013888888888888,
+   "sd_diff": 0.12510060363801534,
+   "ci95_t": [
+    0.6485635368852196,
+    0.7542142408925581
+   ],
+   "p_two_sided": 4.362275675444532e-19,
+   "p_holm": 2.181137837722266e-18,
+   "decision": "CONFIRMED"
+  },
+  "B3_oracle_highbit": {
+   "mean_diff": 0.7465277777777778,
+   "sd_diff": 0.14841995245462944,
+   "ci95_t": [
+    0.6838555283658562,
+    0.8092000271896994
+   ],
+   "p_two_sided": 4.8954100608405336e-18,
+   "p_holm": 1.639636775041249e-17,
+   "decision": "CONFIRMED"
+  },
+  "B4_oracle_popcount": {
+   "mean_diff": 0.7569444444444445,
+   "sd_diff": 0.11504217528105833,
+   "ci95_t": [
+    0.7083663942371552,
+    0.8055224946517339
+   ],
+   "p_two_sided": 1.2024264713011563e-20,
+   "p_holm": 7.214558827806937e-20,
+   "decision": "CONFIRMED"
+  },
+  "C1_dev_select_vs_fixed": {
+   "mean_diff": 0.011284722222222224,
+   "sd_diff": 0.05528362266698146,
+   "ci95_t": [
+    -0.012059504284242711,
+    0.03462894872868716
+   ],
+   "p_two_sided": 0.32771580614285944,
+   "p_holm": 0.32771580614285944,
+   "decision": "NOT_SUPPORTED"
+  },
+  "C2_mixture_vs_fixed": {
+   "mean_diff": -0.2526041666666667,
+   "sd_diff": 0.05805852062904161,
+   "ci95_t": [
+    -0.27712012981833795,
+    -0.22808820351499545
+   ],
+   "p_two_sided": 1.2016599106126803e-16,
+   "p_holm": 2.4033198212253606e-16,
+   "decision": "NEGATIVE"
+  }
+ },
+ "summary": {
+  "mod4:FIXED": 0.9965,
+  "mod4:GLOBAL": 0.0,
+  "mod4:COLD": 0.0,
+  "mod4:ORACLE": 0.9965,
+  "mod5:FIXED_MOD4": 0.2257,
+  "mod5:ORACLE_P": 0.9549,
+  "mod5:DEV_SELECT": 0.2326,
+  "mod5:MIXTURE": 0.0,
+  "mod5:RANDOM_PARTITION": 0.3403,
+  "mod5:COLD": 0.0,
+  "mod3:FIXED_MOD4": 0.2951,
+  "mod3:ORACLE_P": 0.9965,
+  "mod3:DEV_SELECT": 0.3264,
+  "mod3:MIXTURE": 0.0,
+  "mod3:RANDOM_PARTITION": 0.441,
+  "mod3:COLD": 0.0,
+  "highbit:FIXED_MOD4": 0.2535,
+  "highbit:ORACLE_P": 1.0,
+  "highbit:DEV_SELECT": 0.2535,
+  "highbit:MIXTURE": 0.0,
+  "highbit:RANDOM_PARTITION": 0.4236,
+  "highbit:COLD": 0.0,
+  "popcount4:FIXED_MOD4": 0.2361,
+  "popcount4:ORACLE_P": 0.9931,
+  "popcount4:DEV_SELECT": 0.2431,
+  "popcount4:MIXTURE": 0.0,
+  "popcount4:RANDOM_PARTITION": 0.4062,
+  "popcount4:COLD": 0.0
+ },
+ "raw_runs": [
+  {
+   "seed": 10601,
+   "selected": "mod4",
+   "selection_scores": {
+    "mod4": 1.0,
+    "mod5": 1.0,
+    "mod3": 1.0,
+    "highbit": 1.0,
+    "popcount4": 1.0
+   },
+   "A": {
+    "FIXED": 1.0,
+    "GLOBAL": 0.0,
+    "COLD": 0.0,
+    "ORACLE": 1.0
+   },
+   "mod5": {
+    "FIXED_MOD4": 0.08333333333333333,
+    "ORACLE_P": 1.0,
+    "DEV_SELECT": 0.08333333333333333,
+    "MIXTURE": 0.0,
+    "RANDOM_PARTITION": 0.08333333333333333,
+    "COLD": 0.0
+   },
+   "mod3": {
+    "FIXED_MOD4": 0.16666666666666666,
+    "ORACLE_P": 1.0,
+    "DEV_SELECT": 0.16666666666666666,
+    "MIXTURE": 0.0,
+    "RANDOM_PARTITION": 0.16666666666666666,
+    "COLD": 0.0
+   },
+   "highbit": {
+    "FIXED_MOD4": 0.5,
+    "ORACLE_P": 1.0,
+    "DEV_SELECT": 0.5,
+    "MIXTURE": 0.0,
+    "RANDOM_PARTITION": 0.5,
+    "COLD": 0.0
+   },
+   "popcount4": {
+    "FIXED_MOD4": 0.25,
+    "ORACLE_P": 1.0,
+    "DEV_SELECT": 0.25,
+    "MIXTURE": 0.0,
+    "RANDOM_PARTITION": 0.25,
+    "COLD": 0.0
+   }
+  },
+  {
+   "seed": 10602,
+   "selected": "mod4",
+   "selection_scores": {
+    "mod4": 1.0,
+    "mod5": 1.0,
+    "mod3": 1.0,
+    "highbit": 1.0,
+    "popcount4": 1.0
+   },
+   "A": {
+    "FIXED": 1.0,
+    "GLOBAL": 0.0,
+    "COLD": 0.0,
+    "ORACLE": 1.0
+   },
+   "mod5": {
+    "FIXED_MOD4": 0.3333333333333333,
+    "ORACLE_P": 1.0,
+    "DEV_SELECT": 0.3333333333333333,
+    "MIXTURE": 0.0,
+    "RANDOM_PARTITION": 0.3333333333333333,
+    "COLD": 0.0
+   },
+   "mod3": {
+    "FIXED_MOD4": 0.3333333333333333,
+    "ORACLE_P": 1.0,
+    "DEV_SELECT": 0.3333333333333333,
+    "MIXTURE": 0.0,
+    "RANDOM_PARTITION": 0.3333333333333333,
+    "COLD": 0.0
+   },
+   "highbit": {
+    "FIXED_MOD4": 0.16666666666666666,
+    "ORACLE_P": 1.0,
+    "DEV_SELECT": 0.16666666666666666,
+    "MIXTURE": 0.0,
+    "RANDOM_PARTITION": 0.08333333333333333,
+    "COLD": 0.0
+   },
+   "popcount4": {
+    "FIXED_MOD4": 0.08333333333333333,
+    "ORACLE_P": 1.0,
+    "DEV_SELECT": 0.08333333333333333,
+    "MIXTURE": 0.0,
+    "RANDOM_PARTITION": 1.0,
+    "COLD": 0.0
+   }
+  },
+  {
+   "seed": 10603,
+   "selected": "mod4",
+   "selection_scores": {
+    "mod4": 1.0,
+    "mod5": 1.0,
+    "mod3": 1.0,
+    "highbit": 1.0,
+    "popcount4": 0.625
+   },
+   "A": {
+    "FIXED": 1.0,
+    "GLOBAL": 0.0,
+    "COLD": 0.0,
+    "ORACLE": 1.0
+   },
+   "mod5": {
+    "FIXED_MOD4": 0.25,
+    "ORACLE_P": 1.0,
+    "DEV_SELECT": 0.25,
+    "MIXTURE": 0.0,
+    "RANDOM_PARTITION": 0.08333333333333333,
+    "COLD": 0.0
+   },
+   "mod3": {
+    "FIXED_MOD4": 0.3333333333333333,
+    "ORACLE_P": 1.0,
+    "DEV_SELECT": 0.3333333333333333,
+    "MIXTURE": 0.0,
+    "RANDOM_PARTITION": 1.0,
+    "COLD": 0.0
+   },
+   "highbit": {
+    "FIXED_MOD4": 0.3333333333333333,
+    "ORACLE_P": 1.0,
+    "DEV_SELECT": 0.3333333333333333,
+    "MIXTURE": 0.0,
+    "RANDOM_PARTITION": 0.3333333333333333,
+    "COLD": 0.0
+   },
+   "popcount4": {
+    "FIXED_MOD4": 0.3333333333333333,
+    "ORACLE_P": 0.8333333333333334,
+    "DEV_SELECT": 0.3333333333333333,
+    "MIXTURE": 0.0,
+    "RANDOM_PARTITION": 0.4166666666666667,
+    "COLD": 0.0
+   }
+  },
+  {
+   "seed": 10604,
+   "selected": "mod4",
+   "selection_scores": {
+    "mod4": 1.0,
+    "mod5": 1.0,
+    "mod3": 1.0,
+    "highbit": 1.0,
+    "popcount4": 1.0
+   },
+   "A": {
+    "FIXED": 1.0,
+    "GLOBAL": 0.0,
+    "COLD": 0.0,
+    "ORACLE": 1.0
+   },
+   "mod5": {
+    "FIXED_MOD4": 0.25,
+    "ORACLE_P": 1.0,
+    "DEV_SELECT": 0.25,
+    "MIXTURE": 0.0,
+    "RANDOM_PARTITION": 0.25,
+    "COLD": 0.0
+   },
+   "mod3": {
+    "FIXED_MOD4": 0.4166666666666667,
+    "ORACLE_P": 1.0,
+    "DEV_SELECT": 0.4166666666666667,
+    "MIXTURE": 0.0,
+    "RANDOM_PARTITION": 0.16666666666666666,
+    "COLD": 0.0
+   },
+   "highbit": {
+    "FIXED_MOD4": 0.16666666666666666,
+    "ORACLE_P": 1.0,
+    "DEV_SELECT": 0.16666666666666666,
+    "MIXTURE": 0.0,
+    "RANDOM_PARTITION": 0.16666666666666666,
+    "COLD": 0.0
+   },
+   "popcount4": {
+    "FIXED_MOD4": 0.25,
+    "ORACLE_P": 1.0,
+    "DEV_SELECT": 0.25,
+    "MIXTURE": 0.0,
+    "RANDOM_PARTITION": 1.0,
+    "COLD": 0.0
+   }
+  },
+  {
+   "seed": 10605,
+   "selected": "mod4",
+   "selection_scores": {
+    "mod4": 1.0,
+    "mod5": 1.0,
+    "mod3": 1.0,
+    "highbit": 1.0,
+    "popcount4": 1.0
+   },
+   "A": {
+    "FIXED": 1.0,
+    "GLOBAL": 0.0,
+    "COLD": 0.0,
+    "ORACLE": 1.0
+   },
+   "mod5": {
+    "FIXED_MOD4": 0.5833333333333334,
+    "ORACLE_P": 1.0,
+    "DEV_SELECT": 0.5833333333333334,
+    "MIXTURE": 0.0,
+    "RANDOM_PARTITION": 0.5833333333333334,
+    "COLD": 0.0
+   },
+   "mod3": {
+    "FIXED_MOD4": 0.4166666666666667,
+    "ORACLE_P": 1.0,
+    "DEV_SELECT": 0.4166666666666667,
+    "MIXTURE": 0.0,
+    "RANDOM_PARTITION": 0.4166666666666667,
+    "COLD": 0.0
+   },
+   "highbit": {
+    "FIXED_MOD4": 0.08333333333333333,
+    "ORACLE_P": 1.0,
+    "DEV_SELECT": 0.08333333333333333,
+    "MIXTURE": 0.0,
+    "RANDOM_PARTITION": 0.08333333333333333,
+    "COLD": 0.0
+   },
+   "popcount4": {
+    "FIXED_MOD4": 0.25,
+    "ORACLE_P": 1.0,
+    "DEV_SELECT": 0.25,
+    "MIXTURE": 0.0,
+    "RANDOM_PARTITION": 0.25,
+    "COLD": 0.0
+   }
+  },
+  {
+   "seed": 10606,
+   "selected": "mod4",
+   "selection_scores": {
+    "mod4": 1.0,
+    "mod5": 1.0,
+    "mod3": 1.0,
+    "highbit": 1.0,
+    "popcount4": 1.0
+   },
+   "A": {
+    "FIXED": 1.0,
+    "GLOBAL": 0.0,
+    "COLD": 0.0,
+    "ORACLE": 1.0
+   },
+   "mod5": {
+    "FIXED_MOD4": 0.16666666666666666,
+    "ORACLE_P": 1.0,
+    "DEV_SELECT": 0.16666666666666666,
+    "MIXTURE": 0.0,
+    "RANDOM_PARTITION": 0.16666666666666666,
+    "COLD": 0.0
+   },
+   "mod3": {
+    "FIXED_MOD4": 0.25,
+    "ORACLE_P": 1.0,
+    "DEV_SELECT": 0.25,
+    "MIXTURE": 0.0,
+    "RANDOM_PARTITION": 0.3333333333333333,
+    "COLD": 0.0
+   },
+   "highbit": {
+    "FIXED_MOD4": 0.16666666666666666,
+    "ORACLE_P": 1.0,
+    "DEV_SELECT": 0.16666666666666666,
+    "MIXTURE": 0.0,
+    "RANDOM_PARTITION": 1.0,
+    "COLD": 0.0
+   },
+   "popcount4": {
+    "FIXED_MOD4": 0.08333333333333333,
+    "ORACLE_P": 1.0,
+    "DEV_SELECT": 0.08333333333333333,
+    "MIXTURE": 0.0,
+    "RANDOM_PARTITION": 0.25,
+    "COLD": 0.0
+   }
+  },
+  {
+   "seed": 10607,
+   "selected": "mod4",
+   "selection_scores": {
+    "mod4": 1.0,
+    "mod5": 1.0,
+    "mod3": 1.0,
+    "highbit": 1.0,
+    "popcount4": 1.0
+   },
+   "A": {
+    "FIXED": 1.0,
+    "GLOBAL": 0.0,
+    "COLD": 0.0,
+    "ORACLE": 1.0
+   },
+   "mod5": {
+    "FIXED_MOD4": 0.25,
+    "ORACLE_P": 1.0,
+    "DEV_SELECT": 0.25,
+    "MIXTURE": 0.0,
+    "RANDOM_PARTITION": 1.0,
+    "COLD": 0.0
+   },
+   "mod3": {
+    "FIXED_MOD4": 0.5,
+    "ORACLE_P": 1.0,
+    "DEV_SELECT": 0.5,
+    "MIXTURE": 0.0,
+    "RANDOM_PARTITION": 0.25,
+    "COLD": 0.0
+   },
+   "highbit": {
+    "FIXED_MOD4": 0.5833333333333334,
+    "ORACLE_P": 1.0,
+    "DEV_SELECT": 0.5833333333333334,
+    "MIXTURE": 0.0,
+    "RANDOM_PARTITION": 0.08333333333333333,
+    "COLD": 0.0
+   },
+   "popcount4": {
+    "FIXED_MOD4": 0.16666666666666666,
+    "ORACLE_P": 1.0,
+    "DEV_SELECT": 0.16666666666666666,
+    "MIXTURE": 0.0,
+    "RANDOM_PARTITION": 0.3333333333333333,
+    "COLD": 0.0
+   }
+  },
+  {
+   "seed": 10608,
+   "selected": "mod4",
+   "selection_scores": {
+    "mod4": 1.0,
+    "mod5": 1.0,
+    "mod3": 1.0,
+    "highbit": 1.0,
+    "popcount4": 1.0
+   },
+   "A": {
+    "FIXED": 1.0,
+    "GLOBAL": 0.0,
+    "COLD": 0.0,
+    "ORACLE": 1.0
+   },
+   "mod5": {
+    "FIXED_MOD4": 0.3333333333333333,
+    "ORACLE_P": 1.0,
+    "DEV_SELECT": 0.3333333333333333,
+    "MIXTURE": 0.0,
+    "RANDOM_PARTITION": 0.08333333333333333,
+    "COLD": 0.0
+   },
+   "mod3": {
+    "FIXED_MOD4": 0.25,
+    "ORACLE_P": 1.0,
+    "DEV_SELECT": 0.25,
+    "MIXTURE": 0.0,
+    "RANDOM_PARTITION": 0.25,
+    "COLD": 0.0
+   },
+   "highbit": {
+    "FIXED_MOD4": 0.16666666666666666,
+    "ORACLE_P": 1.0,
+    "DEV_SELECT": 0.16666666666666666,
+    "MIXTURE": 0.0,
+    "RANDOM_PARTITION": 1.0,
+    "COLD": 0.0
+   },
+   "popcount4": {
+    "FIXED_MOD4": 0.16666666666666666,
+    "ORACLE_P": 1.0,
+    "DEV_SELECT": 0.16666666666666666,
+    "MIXTURE": 0.0,
+    "RANDOM_PARTITION": 0.4166666666666667,
+    "COLD": 0.0
+   }
+  },
+  {
+   "seed": 10609,
+   "selected": "mod4",
+   "selection_scores": {
+    "mod4": 1.0,
+    "mod5": 1.0,
+    "mod3": 1.0,
+    "highbit": 1.0,
+    "popcount4": 1.0
+   },
+   "A": {
+    "FIXED": 1.0,
+    "GLOBAL": 0.0,
+    "COLD": 0.0,
+    "ORACLE": 1.0
+   },
+   "mod5": {
+    "FIXED_MOD4": 0.08333333333333333,
+    "ORACLE_P": 0.9166666666666666,
+    "DEV_SELECT": 0.08333333333333333,
+    "MIXTURE": 0.0,
+    "RANDOM_PARTITION": 0.3333333333333333,
+    "COLD": 0.0
+   },
+   "mod3": {
+    "FIXED_MOD4": 0.4166666666666667,
+    "ORACLE_P": 1.0,
+    "DEV_SELECT": 0.4166666666666667,
+    "MIXTURE": 0.0,
+    "RANDOM_PARTITION": 0.5833333333333334,
+    "COLD": 0.0
+   },
+   "highbit": {
+    "FIXED_MOD4": 0.16666666666666666,
+    "ORACLE_P": 1.0,
+    "DEV_SELECT": 0.16666666666666666,
+    "MIXTURE": 0.0,
+    "RANDOM_PARTITION": 0.25,
+    "COLD": 0.0
+   },
+   "popcount4": {
+    "FIXED_MOD4": 0.16666666666666666,
+    "ORACLE_P": 1.0,
+    "DEV_SELECT": 0.16666666666666666,
+    "MIXTURE": 0.0,
+    "RANDOM_PARTITION": 1.0,
+    "COLD": 0.0
+   }
+  },
+  {
+   "seed": 10610,
+   "selected": "mod4",
+   "selection_scores": {
+    "mod4": 1.0,
+    "mod5": 0.875,
+    "mod3": 1.0,
+    "highbit": 1.0,
+    "popcount4": 1.0
+   },
+   "A": {
+    "FIXED": 1.0,
+    "GLOBAL": 0.0,
+    "COLD": 0.0,
+    "ORACLE": 1.0
+   },
+   "mod5": {
+    "FIXED_MOD4": 0.3333333333333333,
+    "ORACLE_P": 0.8333333333333334,
+    "DEV_SELECT": 0.3333333333333333,
+    "MIXTURE": 0.0,
+    "RANDOM_PARTITION": 0.16666666666666666,
+    "COLD": 0.0
+   },
+   "mod3": {
+    "FIXED_MOD4": 0.3333333333333333,
+    "ORACLE_P": 1.0,
+    "DEV_SELECT": 0.3333333333333333,
+    "MIXTURE": 0.0,
+    "RANDOM_PARTITION": 0.3333333333333333,
+    "COLD": 0.0
+   },
+   "highbit": {
+    "FIXED_MOD4": 0.25,
+    "ORACLE_P": 1.0,
+    "DEV_SELECT": 0.25,
+    "MIXTURE": 0.0,
+    "RANDOM_PARTITION": 1.0,
+    "COLD": 0.0
+   },
+   "popcount4": {
+    "FIXED_MOD4": 0.25,
+    "ORACLE_P": 1.0,
+    "DEV_SELECT": 0.25,
+    "MIXTURE": 0.0,
+    "RANDOM_PARTITION": 0.25,
+    "COLD": 0.0
+   }
+  },
+  {
+   "seed": 10611,
+   "selected": "mod4",
+   "selection_scores": {
+    "mod4": 1.0,
+    "mod5": 1.0,
+    "mod3": 1.0,
+    "highbit": 1.0,
+    "popcount4": 1.0
+   },
+   "A": {
+    "FIXED": 1.0,
+    "GLOBAL": 0.0,
+    "COLD": 0.0,
+    "ORACLE": 1.0
+   },
+   "mod5": {
+    "FIXED_MOD4": 0.16666666666666666,
+    "ORACLE_P": 1.0,
+    "DEV_SELECT": 0.16666666666666666,
+    "MIXTURE": 0.0,
+    "RANDOM_PARTITION": 0.3333333333333333,
+    "COLD": 0.0
+   },
+   "mod3": {
+    "FIXED_MOD4": 0.16666666666666666,
+    "ORACLE_P": 1.0,
+    "DEV_SELECT": 0.16666666666666666,
+    "MIXTURE": 0.0,
+    "RANDOM_PARTITION": 1.0,
+    "COLD": 0.0
+   },
+   "highbit": {
+    "FIXED_MOD4": 0.25,
+    "ORACLE_P": 1.0,
+    "DEV_SELECT": 0.25,
+    "MIXTURE": 0.0,
+    "RANDOM_PARTITION": 0.5,
+    "COLD": 0.0
+   },
+   "popcount4": {
+    "FIXED_MOD4": 0.25,
+    "ORACLE_P": 1.0,
+    "DEV_SELECT": 0.25,
+    "MIXTURE": 0.0,
+    "RANDOM_PARTITION": 0.3333333333333333,
+    "COLD": 0.0
+   }
+  },
+  {
+   "seed": 10612,
+   "selected": "mod4",
+   "selection_scores": {
+    "mod4": 1.0,
+    "mod5": 1.0,
+    "mod3": 1.0,
+    "highbit": 0.875,
+    "popcount4": 1.0
+   },
+   "A": {
+    "FIXED": 0.9166666666666666,
+    "GLOBAL": 0.0,
+    "COLD": 0.0,
+    "ORACLE": 0.9166666666666666
+   },
+   "mod5": {
+    "FIXED_MOD4": 0.25,
+    "ORACLE_P": 1.0,
+    "DEV_SELECT": 0.25,
+    "MIXTURE": 0.0,
+    "RANDOM_PARTITION": 0.16666666666666666,
+    "COLD": 0.0
+   },
+   "mod3": {
+    "FIXED_MOD4": 0.08333333333333333,
+    "ORACLE_P": 1.0,
+    "DEV_SELECT": 0.08333333333333333,
+    "MIXTURE": 0.0,
+    "RANDOM_PARTITION": 1.0,
+    "COLD": 0.0
+   },
+   "highbit": {
+    "FIXED_MOD4": 0.16666666666666666,
+    "ORACLE_P": 1.0,
+    "DEV_SELECT": 0.16666666666666666,
+    "MIXTURE": 0.0,
+    "RANDOM_PARTITION": 0.3333333333333333,
+    "COLD": 0.0
+   },
+   "popcount4": {
+    "FIXED_MOD4": 0.16666666666666666,
+    "ORACLE_P": 1.0,
+    "DEV_SELECT": 0.16666666666666666,
+    "MIXTURE": 0.0,
+    "RANDOM_PARTITION": 0.3333333333333333,
+    "COLD": 0.0
+   }
+  },
+  {
+   "seed": 10613,
+   "selected": "mod4",
+   "selection_scores": {
+    "mod4": 1.0,
+    "mod5": 1.0,
+    "mod3": 1.0,
+    "highbit": 1.0,
+    "popcount4": 1.0
+   },
+   "A": {
+    "FIXED": 1.0,
+    "GLOBAL": 0.0,
+    "COLD": 0.0,
+    "ORACLE": 1.0
+   },
+   "mod5": {
+    "FIXED_MOD4": 0.08333333333333333,
+    "ORACLE_P": 1.0,
+    "DEV_SELECT": 0.08333333333333333,
+    "MIXTURE": 0.0,
+    "RANDOM_PARTITION": 1.0,
+    "COLD": 0.0
+   },
+   "mod3": {
+    "FIXED_MOD4": 0.5,
+    "ORACLE_P": 1.0,
+    "DEV_SELECT": 0.5,
+    "MIXTURE": 0.0,
+    "RANDOM_PARTITION": 0.25,
+    "COLD": 0.0
+   },
+   "highbit": {
+    "FIXED_MOD4": 0.08333333333333333,
+    "ORACLE_P": 1.0,
+    "DEV_SELECT": 0.08333333333333333,
+    "MIXTURE": 0.0,
+    "RANDOM_PARTITION": 0.16666666666666666,
+    "COLD": 0.0
+   },
+   "popcount4": {
+    "FIXED_MOD4": 0.16666666666666666,
+    "ORACLE_P": 1.0,
+    "DEV_SELECT": 0.16666666666666666,
+    "MIXTURE": 0.0,
+    "RANDOM_PARTITION": 0.08333333333333333,
+    "COLD": 0.0
+   }
+  },
+  {
+   "seed": 10614,
+   "selected": "mod3",
+   "selection_scores": {
+    "mod4": 0.875,
+    "mod5": 0.875,
+    "mod3": 1.0,
+    "highbit": 1.0,
+    "popcount4": 1.0
+   },
+   "A": {
+    "FIXED": 1.0,
+    "GLOBAL": 0.0,
+    "COLD": 0.0,
+    "ORACLE": 1.0
+   },
+   "mod5": {
+    "FIXED_MOD4": 0.08333333333333333,
+    "ORACLE_P": 0.8333333333333334,
+    "DEV_SELECT": 0.25,
+    "MIXTURE": 0.0,
+    "RANDOM_PARTITION": 0.8333333333333334,
+    "COLD": 0.0
+   },
+   "mod3": {
+    "FIXED_MOD4": 0.25,
+    "ORACLE_P": 1.0,
+    "DEV_SELECT": 1.0,
+    "MIXTURE": 0.0,
+    "RANDOM_PARTITION": 0.16666666666666666,
+    "COLD": 0.0
+   },
+   "highbit": {
+    "FIXED_MOD4": 0.4166666666666667,
+    "ORACLE_P": 1.0,
+    "DEV_SELECT": 0.4166666666666667,
+    "MIXTURE": 0.0,
+    "RANDOM_PARTITION": 0.0,
+    "COLD": 0.0
+   },
+   "popcount4": {
+    "FIXED_MOD4": 0.16666666666666666,
+    "ORACLE_P": 1.0,
+    "DEV_SELECT": 0.3333333333333333,
+    "MIXTURE": 0.0,
+    "RANDOM_PARTITION": 0.16666666666666666,
+    "COLD": 0.0
+   }
+  },
+  {
+   "seed": 10615,
+   "selected": "mod4",
+   "selection_scores": {
+    "mod4": 1.0,
+    "mod5": 0.875,
+    "mod3": 1.0,
+    "highbit": 1.0,
+    "popcount4": 1.0
+   },
+   "A": {
+    "FIXED": 1.0,
+    "GLOBAL": 0.0,
+    "COLD": 0.0,
+    "ORACLE": 1.0
+   },
+   "mod5": {
+    "FIXED_MOD4": 0.16666666666666666,
+    "ORACLE_P": 1.0,
+    "DEV_SELECT": 0.16666666666666666,
+    "MIXTURE": 0.0,
+    "RANDOM_PARTITION": 0.16666666666666666,
+    "COLD": 0.0
+   },
+   "mod3": {
+    "FIXED_MOD4": 0.16666666666666666,
+    "ORACLE_P": 1.0,
+    "DEV_SELECT": 0.16666666666666666,
+    "MIXTURE": 0.0,
+    "RANDOM_PARTITION": 0.16666666666666666,
+    "COLD": 0.0
+   },
+   "highbit": {
+    "FIXED_MOD4": 0.0,
+    "ORACLE_P": 1.0,
+    "DEV_SELECT": 0.0,
+    "MIXTURE": 0.0,
+    "RANDOM_PARTITION": 0.0,
+    "COLD": 0.0
+   },
+   "popcount4": {
+    "FIXED_MOD4": 0.4166666666666667,
+    "ORACLE_P": 1.0,
+    "DEV_SELECT": 0.4166666666666667,
+    "MIXTURE": 0.0,
+    "RANDOM_PARTITION": 0.4166666666666667,
+    "COLD": 0.0
+   }
+  },
+  {
+   "seed": 10616,
+   "selected": "mod4",
+   "selection_scores": {
+    "mod4": 1.0,
+    "mod5": 1.0,
+    "mod3": 1.0,
+    "highbit": 1.0,
+    "popcount4": 1.0
+   },
+   "A": {
+    "FIXED": 1.0,
+    "GLOBAL": 0.0,
+    "COLD": 0.0,
+    "ORACLE": 1.0
+   },
+   "mod5": {
+    "FIXED_MOD4": 0.25,
+    "ORACLE_P": 1.0,
+    "DEV_SELECT": 0.25,
+    "MIXTURE": 0.0,
+    "RANDOM_PARTITION": 0.25,
+    "COLD": 0.0
+   },
+   "mod3": {
+    "FIXED_MOD4": 0.16666666666666666,
+    "ORACLE_P": 1.0,
+    "DEV_SELECT": 0.16666666666666666,
+    "MIXTURE": 0.0,
+    "RANDOM_PARTITION": 0.3333333333333333,
+    "COLD": 0.0
+   },
+   "highbit": {
+    "FIXED_MOD4": 0.08333333333333333,
+    "ORACLE_P": 1.0,
+    "DEV_SELECT": 0.08333333333333333,
+    "MIXTURE": 0.0,
+    "RANDOM_PARTITION": 1.0,
+    "COLD": 0.0
+   },
+   "popcount4": {
+    "FIXED_MOD4": 0.4166666666666667,
+    "ORACLE_P": 1.0,
+    "DEV_SELECT": 0.4166666666666667,
+    "MIXTURE": 0.0,
+    "RANDOM_PARTITION": 0.16666666666666666,
+    "COLD": 0.0
+   }
+  },
+  {
+   "seed": 10617,
+   "selected": "mod4",
+   "selection_scores": {
+    "mod4": 1.0,
+    "mod5": 1.0,
+    "mod3": 1.0,
+    "highbit": 1.0,
+    "popcount4": 1.0
+   },
+   "A": {
+    "FIXED": 1.0,
+    "GLOBAL": 0.0,
+    "COLD": 0.0,
+    "ORACLE": 1.0
+   },
+   "mod5": {
+    "FIXED_MOD4": 0.25,
+    "ORACLE_P": 1.0,
+    "DEV_SELECT": 0.25,
+    "MIXTURE": 0.0,
+    "RANDOM_PARTITION": 0.16666666666666666,
+    "COLD": 0.0
+   },
+   "mod3": {
+    "FIXED_MOD4": 0.3333333333333333,
+    "ORACLE_P": 1.0,
+    "DEV_SELECT": 0.3333333333333333,
+    "MIXTURE": 0.0,
+    "RANDOM_PARTITION": 0.4166666666666667,
+    "COLD": 0.0
+   },
+   "highbit": {
+    "FIXED_MOD4": 0.3333333333333333,
+    "ORACLE_P": 1.0,
+    "DEV_SELECT": 0.3333333333333333,
+    "MIXTURE": 0.0,
+    "RANDOM_PARTITION": 1.0,
+    "COLD": 0.0
+   },
+   "popcount4": {
+    "FIXED_MOD4": 0.25,
+    "ORACLE_P": 1.0,
+    "DEV_SELECT": 0.25,
+    "MIXTURE": 0.0,
+    "RANDOM_PARTITION": 0.3333333333333333,
+    "COLD": 0.0
+   }
+  },
+  {
+   "seed": 10618,
+   "selected": "mod4",
+   "selection_scores": {
+    "mod4": 1.0,
+    "mod5": 1.0,
+    "mod3": 1.0,
+    "highbit": 1.0,
+    "popcount4": 1.0
+   },
+   "A": {
+    "FIXED": 1.0,
+    "GLOBAL": 0.0,
+    "COLD": 0.0,
+    "ORACLE": 1.0
+   },
+   "mod5": {
+    "FIXED_MOD4": 0.08333333333333333,
+    "ORACLE_P": 1.0,
+    "DEV_SELECT": 0.08333333333333333,
+    "MIXTURE": 0.0,
+    "RANDOM_PARTITION": 0.08333333333333333,
+    "COLD": 0.0
+   },
+   "mod3": {
+    "FIXED_MOD4": 0.4166666666666667,
+    "ORACLE_P": 1.0,
+    "DEV_SELECT": 0.4166666666666667,
+    "MIXTURE": 0.0,
+    "RANDOM_PARTITION": 1.0,
+    "COLD": 0.0
+   },
+   "highbit": {
+    "FIXED_MOD4": 0.25,
+    "ORACLE_P": 1.0,
+    "DEV_SELECT": 0.25,
+    "MIXTURE": 0.0,
+    "RANDOM_PARTITION": 0.16666666666666666,
+    "COLD": 0.0
+   },
+   "popcount4": {
+    "FIXED_MOD4": 0.25,
+    "ORACLE_P": 1.0,
+    "DEV_SELECT": 0.25,
+    "MIXTURE": 0.0,
+    "RANDOM_PARTITION": 0.08333333333333333,
+    "COLD": 0.0
+   }
+  },
+  {
+   "seed": 10619,
+   "selected": "mod4",
+   "selection_scores": {
+    "mod4": 1.0,
+    "mod5": 0.875,
+    "mod3": 1.0,
+    "highbit": 1.0,
+    "popcount4": 1.0
+   },
+   "A": {
+    "FIXED": 1.0,
+    "GLOBAL": 0.0,
+    "COLD": 0.0,
+    "ORACLE": 1.0
+   },
+   "mod5": {
+    "FIXED_MOD4": 0.25,
+    "ORACLE_P": 0.6666666666666666,
+    "DEV_SELECT": 0.25,
+    "MIXTURE": 0.0,
+    "RANDOM_PARTITION": 0.25,
+    "COLD": 0.0
+   },
+   "mod3": {
+    "FIXED_MOD4": 0.5,
+    "ORACLE_P": 1.0,
+    "DEV_SELECT": 0.5,
+    "MIXTURE": 0.0,
+    "RANDOM_PARTITION": 0.5,
+    "COLD": 0.0
+   },
+   "highbit": {
+    "FIXED_MOD4": 0.25,
+    "ORACLE_P": 1.0,
+    "DEV_SELECT": 0.25,
+    "MIXTURE": 0.0,
+    "RANDOM_PARTITION": 0.25,
+    "COLD": 0.0
+   },
+   "popcount4": {
+    "FIXED_MOD4": 0.25,
+    "ORACLE_P": 1.0,
+    "DEV_SELECT": 0.25,
+    "MIXTURE": 0.0,
+    "RANDOM_PARTITION": 0.25,
+    "COLD": 0.0
+   }
+  },
+  {
+   "seed": 10620,
+   "selected": "mod4",
+   "selection_scores": {
+    "mod4": 1.0,
+    "mod5": 1.0,
+    "mod3": 1.0,
+    "highbit": 1.0,
+    "popcount4": 1.0
+   },
+   "A": {
+    "FIXED": 1.0,
+    "GLOBAL": 0.0,
+    "COLD": 0.0,
+    "ORACLE": 1.0
+   },
+   "mod5": {
+    "FIXED_MOD4": 0.25,
+    "ORACLE_P": 1.0,
+    "DEV_SELECT": 0.25,
+    "MIXTURE": 0.0,
+    "RANDOM_PARTITION": 1.0,
+    "COLD": 0.0
+   },
+   "mod3": {
+    "FIXED_MOD4": 0.16666666666666666,
+    "ORACLE_P": 1.0,
+    "DEV_SELECT": 0.16666666666666666,
+    "MIXTURE": 0.0,
+    "RANDOM_PARTITION": 0.4166666666666667,
+    "COLD": 0.0
+   },
+   "highbit": {
+    "FIXED_MOD4": 0.4166666666666667,
+    "ORACLE_P": 1.0,
+    "DEV_SELECT": 0.4166666666666667,
+    "MIXTURE": 0.0,
+    "RANDOM_PARTITION": 0.16666666666666666,
+    "COLD": 0.0
+   },
+   "popcount4": {
+    "FIXED_MOD4": 0.25,
+    "ORACLE_P": 1.0,
+    "DEV_SELECT": 0.25,
+    "MIXTURE": 0.0,
+    "RANDOM_PARTITION": 0.08333333333333333,
+    "COLD": 0.0
+   }
+  },
+  {
+   "seed": 10621,
+   "selected": "mod4",
+   "selection_scores": {
+    "mod4": 1.0,
+    "mod5": 1.0,
+    "mod3": 1.0,
+    "highbit": 1.0,
+    "popcount4": 1.0
+   },
+   "A": {
+    "FIXED": 1.0,
+    "GLOBAL": 0.0,
+    "COLD": 0.0,
+    "ORACLE": 1.0
+   },
+   "mod5": {
+    "FIXED_MOD4": 0.25,
+    "ORACLE_P": 1.0,
+    "DEV_SELECT": 0.25,
+    "MIXTURE": 0.0,
+    "RANDOM_PARTITION": 0.4166666666666667,
+    "COLD": 0.0
+   },
+   "mod3": {
+    "FIXED_MOD4": 0.16666666666666666,
+    "ORACLE_P": 1.0,
+    "DEV_SELECT": 0.16666666666666666,
+    "MIXTURE": 0.0,
+    "RANDOM_PARTITION": 0.3333333333333333,
+    "COLD": 0.0
+   },
+   "highbit": {
+    "FIXED_MOD4": 0.25,
+    "ORACLE_P": 1.0,
+    "DEV_SELECT": 0.25,
+    "MIXTURE": 0.0,
+    "RANDOM_PARTITION": 1.0,
+    "COLD": 0.0
+   },
+   "popcount4": {
+    "FIXED_MOD4": 0.5,
+    "ORACLE_P": 1.0,
+    "DEV_SELECT": 0.5,
+    "MIXTURE": 0.0,
+    "RANDOM_PARTITION": 0.08333333333333333,
+    "COLD": 0.0
+   }
+  },
+  {
+   "seed": 10622,
+   "selected": "mod4",
+   "selection_scores": {
+    "mod4": 1.0,
+    "mod5": 1.0,
+    "mod3": 1.0,
+    "highbit": 1.0,
+    "popcount4": 1.0
+   },
+   "A": {
+    "FIXED": 1.0,
+    "GLOBAL": 0.0,
+    "COLD": 0.0,
+    "ORACLE": 1.0
+   },
+   "mod5": {
+    "FIXED_MOD4": 0.16666666666666666,
+    "ORACLE_P": 1.0,
+    "DEV_SELECT": 0.16666666666666666,
+    "MIXTURE": 0.0,
+    "RANDOM_PARTITION": 0.25,
+    "COLD": 0.0
+   },
+   "mod3": {
+    "FIXED_MOD4": 0.16666666666666666,
+    "ORACLE_P": 1.0,
+    "DEV_SELECT": 0.16666666666666666,
+    "MIXTURE": 0.0,
+    "RANDOM_PARTITION": 0.4166666666666667,
+    "COLD": 0.0
+   },
+   "highbit": {
+    "FIXED_MOD4": 0.16666666666666666,
+    "ORACLE_P": 1.0,
+    "DEV_SELECT": 0.16666666666666666,
+    "MIXTURE": 0.0,
+    "RANDOM_PARTITION": 0.5,
+    "COLD": 0.0
+   },
+   "popcount4": {
+    "FIXED_MOD4": 0.25,
+    "ORACLE_P": 1.0,
+    "DEV_SELECT": 0.25,
+    "MIXTURE": 0.0,
+    "RANDOM_PARTITION": 1.0,
+    "COLD": 0.0
+   }
+  },
+  {
+   "seed": 10623,
+   "selected": "mod4",
+   "selection_scores": {
+    "mod4": 1.0,
+    "mod5": 1.0,
+    "mod3": 1.0,
+    "highbit": 1.0,
+    "popcount4": 1.0
+   },
+   "A": {
+    "FIXED": 1.0,
+    "GLOBAL": 0.0,
+    "COLD": 0.0,
+    "ORACLE": 1.0
+   },
+   "mod5": {
+    "FIXED_MOD4": 0.5,
+    "ORACLE_P": 1.0,
+    "DEV_SELECT": 0.5,
+    "MIXTURE": 0.0,
+    "RANDOM_PARTITION": 0.16666666666666666,
+    "COLD": 0.0
+   },
+   "mod3": {
+    "FIXED_MOD4": 0.3333333333333333,
+    "ORACLE_P": 1.0,
+    "DEV_SELECT": 0.3333333333333333,
+    "MIXTURE": 0.0,
+    "RANDOM_PARTITION": 0.5,
+    "COLD": 0.0
+   },
+   "highbit": {
+    "FIXED_MOD4": 0.5,
+    "ORACLE_P": 1.0,
+    "DEV_SELECT": 0.5,
+    "MIXTURE": 0.0,
+    "RANDOM_PARTITION": 0.25,
+    "COLD": 0.0
+   },
+   "popcount4": {
+    "FIXED_MOD4": 0.08333333333333333,
+    "ORACLE_P": 1.0,
+    "DEV_SELECT": 0.08333333333333333,
+    "MIXTURE": 0.0,
+    "RANDOM_PARTITION": 1.0,
+    "COLD": 0.0
+   }
+  },
+  {
+   "seed": 10624,
+   "selected": "mod4",
+   "selection_scores": {
+    "mod4": 1.0,
+    "mod5": 0.875,
+    "mod3": 1.0,
+    "highbit": 1.0,
+    "popcount4": 1.0
+   },
+   "A": {
+    "FIXED": 1.0,
+    "GLOBAL": 0.0,
+    "COLD": 0.0,
+    "ORACLE": 1.0
+   },
+   "mod5": {
+    "FIXED_MOD4": 0.0,
+    "ORACLE_P": 0.6666666666666666,
+    "DEV_SELECT": 0.0,
+    "MIXTURE": 0.0,
+    "RANDOM_PARTITION": 0.0,
+    "COLD": 0.0
+   },
+   "mod3": {
+    "FIXED_MOD4": 0.25,
+    "ORACLE_P": 0.9166666666666666,
+    "DEV_SELECT": 0.25,
+    "MIXTURE": 0.0,
+    "RANDOM_PARTITION": 0.25,
+    "COLD": 0.0
+   },
+   "highbit": {
+    "FIXED_MOD4": 0.3333333333333333,
+    "ORACLE_P": 1.0,
+    "DEV_SELECT": 0.3333333333333333,
+    "MIXTURE": 0.0,
+    "RANDOM_PARTITION": 0.3333333333333333,
+    "COLD": 0.0
+   },
+   "popcount4": {
+    "FIXED_MOD4": 0.25,
+    "ORACLE_P": 1.0,
+    "DEV_SELECT": 0.25,
+    "MIXTURE": 0.0,
+    "RANDOM_PARTITION": 0.25,
+    "COLD": 0.0
+   }
+  }
+ ],
+ "selection": {
+  "10601": "mod4",
+  "10602": "mod4",
+  "10603": "mod4",
+  "10604": "mod4",
+  "10605": "mod4",
+  "10606": "mod4",
+  "10607": "mod4",
+  "10608": "mod4",
+  "10609": "mod4",
+  "10610": "mod4",
+  "10611": "mod4",
+  "10612": "mod4",
+  "10613": "mod4",
+  "10614": "mod3",
+  "10615": "mod4",
+  "10616": "mod4",
+  "10617": "mod4",
+  "10618": "mod4",
+  "10619": "mod4",
+  "10620": "mod4",
+  "10621": "mod4",
+  "10622": "mod4",
+  "10623": "mod4",
+  "10624": "mod4"
+ },
+ "limitations": [
+  "Constructed microcosm; five candidate partitions.",
+  "The dev-selected partition uses dev accuracy, not a learned family-feature model.",
+  "No external live engine reproduction; count 0.",
+  "The same team writes the generator, baselines and engine."
+ ],
+ "host": "Linux-7.0.0-44-generic-x86_64-with-glibc2.43",
+ "wall_seconds": 8.92
+}
